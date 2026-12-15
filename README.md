@@ -6,9 +6,9 @@
 
 <details>
 <summary align="center">
-  <img src="./assets/enter-gate.svg" width="100%" alt="Domain Expansion: Ultimate Detective — Click anywhere to enter the domain"/>
+  <a><picture><img src="./assets/enter-gate.svg" width="100%" alt="Domain Expansion: Ultimate Detective — Click anywhere to enter the domain"/></picture></a>
   <br/>
-  <sub><b>◈ Click anywhere on the sealed gate above to unlock the full dossier (click again to seal) ◈</b></sub>
+  <sub><b>▶ CLICK ANYWHERE ABOVE TO ENTER THE DOMAIN (CLICK AGAIN TO SEAL) ◀</b></sub>
 </summary>
 
 <br/>
@@ -33,7 +33,7 @@
 </table>
 
 <p align="center">
-  <img src="./assets/terminal-dossier.svg" width="100%" alt="root@void:~# cat dossier.yml — Abdurrahmen Neji dossier"/>
+  <img src="./assets/terminal-dossier.svg" width="100%" alt="root@void:~# cat profile.yml — Abdurrahmen Neji profile"/>
 </p>
 
 <p align="center">
