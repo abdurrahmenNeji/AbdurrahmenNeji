@@ -38,8 +38,6 @@
 
 <p align="center"><img src="./assets/energy-divider.svg" width="100%" alt=""/></p>
 
-<!-- audio inshallah-->
-[Uploading Detective Conan Movie 21 The Crimson Love Letter - Main Theme.mp3…]()
 
 <!-- ══════════════════ OPERATING PROTOCOL + TRUE DETECTIVE ══════════════════ -->
 <img align="right" width="310" src="./assets/media/conan-aura.gif" alt="True Detective — Conan &amp; Shinichi"/>
