@@ -4,18 +4,21 @@
      Self-contained animated SVGs in /assets/ + daily auto-updating stats.
      ════════════════════════════════════════════════════════════════════════ -->
 
+<details>
+<summary align="center">
+  <img src="./assets/enter-gate.svg" width="100%" alt="Domain Expansion: Ultimate Detective — Click anywhere to enter the domain"/>
+  <br/>
+  <sub><b>◈ Click anywhere on the sealed gate above to unlock the full dossier (click again to seal) ◈</b></sub>
+</summary>
+
+<br/>
+
 <p align="center">
   <img src="./assets/hero-banner.svg" width="100%" alt="ABDURRAHMEN NEJI — Information Systems Security · IT Audit &amp; GRC · QA Automation"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/abdurrahmenNeji"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=C084FC&center=true&vCenter=true&width=800&height=46&lines=There%20is%20always%20only%20one%20truth%20%E2%80%94%20%E7%9C%9F%E5%AE%9F%E3%81%AF%E3%81%84%E3%81%A4%E3%82%82%E3%81%B2%E3%81%A8%E3%81%A4;Master%27s%20in%20Information%20Systems%20Security%20%28ISG%20Tunis%29;ISO%2027001%20%28SMSI%29%20%C2%B7%20IT%20Audit%2C%20GRC%20%26%20SOC%20%28Wazuh%29;Co-Founder%20%40%20SecuriNets%20ISGT%20%C2%B7%20QA%20Automation%20%26%20Builder" alt="There is always only one truth · Master's in Information Systems Security · ISO 27001 &amp; GRC · QA Automation"/></a>
-</p>
-
-<p align="center">
-  <a href="https://raw.githack.com/abdurrahmenNeji/AbdurrahmenNeji/main/assets/media/cold-aura-21.mp4"><img src="./assets/cold-aura-21.svg" width="640" alt="Play the main theme from Detective Conan Movie 21 — The Crimson Love Letter (3:07)"/></a>
-  <br/>
-  <sub>Open the soundtrack in a new tab to listen while you scroll. · <a href="./assets/media/cold-aura-21.mp4">MP4 on GitHub</a></sub>
 </p>
 
 <table align="center">
@@ -43,9 +46,6 @@
 </p>
 
 <p align="center"><img src="./assets/energy-divider.svg" width="100%" alt=""/></p>
-
-<!-- audio inshallah-->
-[Uploading Detective Conan Movie 21 The Crimson Love Letter - Main Theme.mp3…]()
 
 <!-- ══════════════════ OPERATING PROTOCOL + TRUE DETECTIVE ══════════════════ -->
 <img align="right" width="310" src="./assets/media/conan-aura.gif" alt="True Detective — Conan &amp; Shinichi"/>
@@ -302,3 +302,5 @@
 <p align="center">
   <img src="./assets/footer-wave.svg" width="100%" alt="Throughout Heaven and Earth, there is only one truth."/>
 </p>
+
+</details>
