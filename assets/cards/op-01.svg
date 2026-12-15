@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" role="img" aria-labelledby="t">
+  <title id="t">E-Commerce Test Automation — End-to-end QA test framework with Playwright locators &amp; dynamic data.</title>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150d2b"/>
+      <stop offset="1" stop-color="#0d0818"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="corner" gradientUnits="userSpaceOnUse" cx="400" cy="0" r="220">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><rect x="1" y="1" width="418" height="158" rx="14"/></clipPath>
+    
+    
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <rect width="420" height="160" fill="url(#corner)"/>
+    <g transform="translate(372 118)" fill="none" opacity=".15">
+      <circle r="54" stroke="#a855f7" stroke-width="1" stroke-dasharray="2 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="#3b1d6a" stroke-width="1.2"/>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.6" pathLength="1000" stroke-dasharray="110 890" stroke-linecap="round" filter="url(#softGlow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="7s" begin="-0.8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="26" width="3" height="40" rx="1.5" fill="#a855f7" filter="url(#softGlow)"/>
+
+  <text x="22" y="30" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.8">OP-01 <tspan fill="#a78bfa" font-weight="400">// QA · PLAYWRIGHT</tspan></text>
+  <rect x="354" y="28" width="44" height="44" rx="11" fill="#1b1138" stroke="#3b1d6a"/><image href="data:image/png;base64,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" x="360" y="34" width="32" height="32"/>
+
+  <text x="22" y="58" class="sans" font-size="17" font-weight="700" fill="#f3e8ff">E-Commerce Test Automation</text>
+  <text x="22" y="77" class="mono" font-size="10.2" fill="#a78bfa">Automation-of-tests-on-a-demo-e-commerce-website.</text>
+  <g class="sans" font-size="12.8" fill="#e9d5ff" opacity=".88">
+    <text x="22" y="100">End-to-end QA test framework with</text>
+    <text x="22" y="116">Playwright locators &amp; dynamic data.</text>
+  </g>
+  <g class="mono" font-size="9.8" letter-spacing=".3"><rect x="22.0" y="128" width="83.0" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="63.5" y="140.5" text-anchor="middle" fill="#c084fc">PLAYWRIGHT</text><rect x="112.0" y="128" width="37.5" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="130.8" y="140.5" text-anchor="middle" fill="#c084fc">E2E</text><rect x="156.5" y="128" width="31.0" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="172.0" y="140.5" text-anchor="middle" fill="#c084fc">QA</text></g>
+  <path d="M389 132H399V142M399 132L389.5 141.5" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
+</svg>

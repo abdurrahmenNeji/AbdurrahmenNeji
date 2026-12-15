@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" role="img" aria-labelledby="t">
+  <title id="t">Startup Investment Marketplace — Full-stack Django REST + Svelte platform &amp; AI document workflows.</title>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150d2b"/>
+      <stop offset="1" stop-color="#0d0818"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="corner" gradientUnits="userSpaceOnUse" cx="400" cy="0" r="220">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><rect x="1" y="1" width="418" height="158" rx="14"/></clipPath>
+    <clipPath id="rc"><circle cx="376" cy="50" r="19"/></clipPath>
+    
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <rect width="420" height="160" fill="url(#corner)"/>
+    <g transform="translate(372 118)" fill="none" opacity=".15">
+      <circle r="54" stroke="#a855f7" stroke-width="1" stroke-dasharray="2 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="#3b1d6a" stroke-width="1.2"/>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.6" pathLength="1000" stroke-dasharray="110 890" stroke-linecap="round" filter="url(#softGlow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="7s" begin="-1.6s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="26" width="3" height="40" rx="1.5" fill="#a855f7" filter="url(#softGlow)"/>
+
+  <text x="22" y="30" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.8">OP-02 <tspan fill="#a78bfa" font-weight="400">// PYTHON · DJANGO</tspan></text>
+  <circle cx="376" cy="50" r="22" fill="#1b1138" stroke="#3b1d6a"/><image href="data:image/png;base64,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" x="357" y="31" width="38" height="38" clip-path="url(#rc)"/>
+
+  <text x="22" y="58" class="sans" font-size="17" font-weight="700" fill="#f3e8ff">Startup Investment Marketplace</text>
+  <text x="22" y="77" class="mono" font-size="10.2" fill="#a78bfa">startup-investment-marketplace</text>
+  <g class="sans" font-size="12.8" fill="#e9d5ff" opacity=".88">
+    <text x="22" y="100">Full-stack Django REST + Svelte</text>
+    <text x="22" y="116">platform &amp; AI document workflows.</text>
+  </g>
+  <g class="mono" font-size="9.8" letter-spacing=".3"><rect x="22.0" y="128" width="57.0" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="50.5" y="140.5" text-anchor="middle" fill="#c084fc">PYTHON</text><rect x="86.0" y="128" width="57.0" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="114.5" y="140.5" text-anchor="middle" fill="#c084fc">DJANGO</text><rect x="150.0" y="128" width="57.0" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="178.5" y="140.5" text-anchor="middle" fill="#c084fc">SVELTE</text></g>
+  <path d="M389 132H399V142M399 132L389.5 141.5" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
+</svg>

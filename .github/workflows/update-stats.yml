@@ -1,0 +1,43 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Daily Telemetry Sync (TryHackMe Streak +1 & Live Monkeytype Stats)
+#  Regenerates assets/tryhackme-stats.svg and assets/monkeytype-stats.svg daily.
+# ─────────────────────────────────────────────────────────────────────────────
+name: Update Live Telemetry Cards
+
+on:
+  schedule:
+    - cron: "5 0 * * *" # daily at 00:05 UTC
+  workflow_dispatch: # manual trigger from Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: true
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate TryHackMe & Monkeytype SVGs
+        run: python scripts/update_stats.py
+
+      - name: Commit updated SVGs if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/tryhackme-stats.svg assets/monkeytype-stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: daily sync TryHackMe streak & Monkeytype stats"
+            git push
+          fi

@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" role="img" aria-labelledby="t d">
+  <title id="t">TryHackMe Stats — abdurrahmenneji</title>
+  <desc id="d">TryHackMe 330-day streak, Top 6%, Platinum League, Rank #1 Gold League.</desc>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .pulse { animation: p 2.8s ease-in-out infinite; }
+    @keyframes p { 0%,100% { opacity: .55; } 50% { opacity: 1; } }
+    .float { animation: fl 3.2s ease-in-out infinite; }
+    @keyframes fl { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140b29"/>
+      <stop offset="1" stop-color="#0d0818"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="goldGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#f59e0b" stop-opacity=".42"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="purpGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".34"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="558" height="208" rx="14" fill="url(#bg)" stroke="#3b1d6a" stroke-width="1.2"/>
+  <rect x="1" y="1" width="558" height="208" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.5" pathLength="1000" stroke-dasharray="140 860" stroke-linecap="round" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Header -->
+  <circle cx="24" cy="28" r="4" fill="#a855f7" filter="url(#glow)" class="pulse"/>
+  <text x="36" y="32" class="mono" font-size="12" font-weight="700" fill="#c084fc" letter-spacing="1.8">TRYHACKME // ABDURRAHMENNEJI</text>
+  <rect x="458" y="17" width="80" height="20" rx="10" fill="#1e1138" stroke="#3b1d6a"/>
+  <circle cx="471" cy="27" r="3" fill="#38bdf8" class="pulse"/>
+  <text x="480" y="30.5" class="mono" font-size="9.5" font-weight="700" fill="#38bdf8" letter-spacing="1">DAILY +1</text>
+  <line x1="20" y1="48" x2="540" y2="48" stroke="#3b1d6a" stroke-opacity=".6"/>
+
+  <!-- Left: Streak Ring -->
+  <g transform="translate(88 112)">
+    <circle r="52" fill="url(#purpGlow)"/>
+    <circle r="44" fill="none" stroke="#241345" stroke-width="6"/>
+    <circle r="44" fill="none" stroke="url(#glint)" stroke-width="6" stroke-dasharray="235 45" stroke-linecap="round" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <text y="-2" text-anchor="middle" class="sans" font-size="27" font-weight="800" fill="#f3e8ff">330</text>
+    <text y="14" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#c084fc" letter-spacing="1.6">DAY STREAK</text>
+    <text y="27" text-anchor="middle" class="mono" font-size="8" fill="#38bdf8">AUTO-UPDATING</text>
+  </g>
+
+  <!-- Middle: Ranking & Platinum League -->
+  <line x1="164" y1="66" x2="164" y2="158" stroke="#3b1d6a" stroke-opacity=".55"/>
+  <g transform="translate(186 78)">
+    <text y="10" class="mono" font-size="10" fill="#a78bfa" letter-spacing="1.5">GLOBAL RANKING</text>
+    <text y="34" class="sans" font-size="23" font-weight="800" fill="#38bdf8" filter="url(#glow)">Top 6%</text>
+
+    <text y="58" class="mono" font-size="10" fill="#a78bfa" letter-spacing="1.5">HIGHEST LEAGUE</text>
+    <text y="80" class="sans" font-size="20" font-weight="800" fill="#f3e8ff">Platinum</text>
+  </g>
+
+  <!-- Right: Gold League #1 with Trophy -->
+  <line x1="364" y1="66" x2="364" y2="158" stroke="#3b1d6a" stroke-opacity=".55"/>
+  <g transform="translate(460 105)">
+    <circle r="46" fill="url(#goldGlow)" class="pulse"/>
+    <g class="float">
+      <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFgAAABYCAYAAABxlTA0AAAACXBIWXMAAAAAAAAAAQCEeRdzAAAQAElEQVR4nO1cCXgVRbY+1ctdk5CNQIAs7AkIBEVZhVEBERVFHZcZF8aZ57gvPMX3uY0+dXRGR2d0FFEHnTcujKLiirIoCAIioIAYCBBCIBvZc7fu291V71R33+QmBMl2CfN9OV/q65vu6uquv0+dOlsVgZOI3E6SMmY4jMvuJwweNUickpIgiG4H5FKdESDA/0CQQDQoPdIQFA7X+6mwv4QVlFayTYEQSIeP0NqKGrZVDQPFquHu7g8nqbtfgJNDAvdtV8p/uWK6fFmqQHqHaxCdAAGqAzC8LshWEXlxMJCcJFd24tHBzzMOOhiEgC/EoC7ISorKmf9AqbFm+z5WuLuIfbP/sHGg3g+l3dG3kwLgx292vH3nVc6LdnzB4Kf9BAQRTPAkF4JogmqBy8GUNDyG8ahwbmYW6NgLQWTgwt/9e5H+A1MJzMgThzP8PGH8SOV1rHp3MS34Lp9+vWGnsRpBz69tYIdPRN+6HWBRdDjOnUBP9/sZVJciv6I0EG1uFQQUC4J15KCb/4v2b9EC1gRXtv4HLBSbUDVeGFAUFAxLioOkTB0mTjw7V5qoX8ruraiH2p1FRsGqrdpnX22BDw+V0+2x6l+3A5zdVxuTEO9NITKFgRMEKNyEwGgocp0IJrGKKXzBAjsCOBEQyZYfQLKOJFLfQMCxGAi4pgLoyPn8t4eRpCkDpPFnD5PG+y6HR74v0re+v05/4/MNdIk/wMq7sn8nAcAsPSnB5dTDAUgZSMEZR6B0JwN/NTEB4pwcASwy0UVIIBbAQKLAt7nbFN78wJrq8A/B8JqOYCshPFbheeTwsfHyaRN/JZ1296XwyEebw0te+0R/puwI29MV/et2gEcNFWZJQhiQsYChvIxLZTBkGkA9Tkk1xTjZ+YjJhYS/KWu6j4Nu/tviHLHB5qIh+mtERgIHHOx6/EPo2HZ9LUB1GQFZgoR5Y5w3XDnFee2S9co/n31Tvyekgq8z/et2gIdnyxkC4fBaaHAw+c+kAQx69UNOq2fgqyQQqreA5nKVSweTM8EGzD5yUPl10O1ztPn1xo8R9VFMssFWkbOLkW8lEVy/Gev6/ewJMOPu5/03b9oJX9hPa3f/uhFgAg6RxQ/P9kzQdaX5JWYDjeRORJmZxEz5qQYQhAYCmoL6AeOAM4tbsS4TbHCNJmAZbVE4PtR+BIsUayhEPgSX41qYQMF3AGlZdND7T8R/fv3jges/30hf60gvuxXgXl4W1zdVEgxqj9tWyAQGrI57ONiJzNSPDdQSuCw19CYAqWaBHZHVzP5Q1K5jjQBrJETuMQGPAjjyP3/eoXyA1CwCT9zueHLjTnVdvZ/ta28vuxFgBoMzYVxaYijZoK2D26J6Iwica2UXFncUJ0YByYsJvNF03tAtbYL/jhR+ztQy7P91jdchZj1+X2o2jqA0AxyymNY7kWT9xwGclS7neF0GBEJtALjl3VEy1Zy/JIvroppv5OAIsJzjTa7n3I9igBstTGcWwBHORYPF4QHwpgDEp+FvB4G9B8OlByvEjY3ypR3UTQBbE0becHki48KzAy9+FLUy/3BNgat53BpsfCww++McfYOpgYhN7ZkTKg6X/CJSrGnhYEdeK1YA8y5px6uUnU5w+mo/97aLWBT2x1ECTFGjNz8norJdUCxs7ujjuxRgtwCpc4Z7FwxNYhfUBOjWA/Xs0May8P/VqWx385oMvG4xZeTA8DhNd3blK3Q5GThz5hfR6o7e34UAE8jJYhOenC/cIzkN0EJSbn0pge07nDe98E3g/u+OGC9G1+6TIuSm9hIclLZft+QkiE2/TVXNVssihoY54XWs6aZ2sa1wmELBQWN1R9voQoDRMEgSWZ8cHVSd95JC0nCA9DFC4oD+nhfmvxUI7qihr0dq52bpg+PiEhxa+LiSpDkRDh6BhnJbF0YguRHSgJZYoJaBC01tbwqD9JEUXAm2KtZBEvEjFle4akoq6ktOAkODgC9oCIGQiDY/beQeRxKF0y4gcEe19+mb3/Z9ipN4JT+fnQ5DJJG02yvOuVNpAChYK6CGQEz/sBsleWquDgOSGdQVC+A7LIGm4nlkwc4wsYgmY2mVUFndAEUnBcCFh9j20hpnQ3afQIKmC+ZZzmHcr3v2bCFl7Boya1MZ+xd3g52WK0wA1k7uBWsSiu9nwFmPqMidlkUhOS1fMVdGsvCxer0MtQXcoGjhwGgnockM+YVKsdVCx9rpQoAp1Aag+OM1vjULrnXM0XTbpELSUdfs0w8Ni4Gk/6Yyzhk0KTPdNZzSFh6ZNhDDoSH3oiB5bKuNWkduIIBtEIZ9eODqH+mkEEZG2H9I2dxR7uXU5WraM2+Gb50yVh42cZSQ4w9GdE4CgsMATxIxlaA+iSw+I92Trht+aC/ApgxGMLVaEY0LhuLI5i8WcQKjEcFdGxQBFjsOMME5JBj2wo6CwNYONwIxALjGB4euvC9w7gsLnG/PGC9PcsgUVR0AJ5q2DgeYOlmcBxI9LsI6MssTlKvhKtEsHGD+v7NvGGQvM2Uy51xDJZZDvhPEfc0NaFqUVEK7zeNoiomhUV4NxZfeq04+81R64ZQ8esbQDMcctEcDG3exNfz6gD5wtsehyZR10Miwb2OoTTCBg8wnPMMyKpBzjXC7x8VRJIoClB4JlB+qFI50xtLsMoCdAulzWm/x4gmZjkvSEogb1VvW4Gehzcv1r56vUK7yU/aTVZNwJ3eQq79RgYcOE0ONRUBthBnEFEUUtQeiS51GWBAEOFgaLkEtsqIz7XQZwHdMdS7+zXny7HiczCSPBZuuEFSbXOdu2+KY/9I3ykMbyvVF/PzhclgVCjvC8U7FAR3lYpt4xJmZLjRi68jMBJt0Qv6a7aISvG0PW9cK90r9PeKENA/JDiGjHGzQ1+Cxxr521GzYRQATGH8upA6aqkNAIY2PcOBPb38d0kaQtOwsz0v3vR10rC/Tnw+ihhUIGWKCq3NPtSY2YmoWYKtsRkiwQh6dJF2nUFhCCqPPjU6WLrnudOfDowYLo+K8PK5H4FCJceSrvXT1BwWhh+rDR8vrLgKYwQ97wz/Onhp3BtX1o65KCQxGzaJwd8D5x/zXjC/La9muwkOBvRm9SY5udOKxONNLTmaLB2sC5BNdo77W0WaxnZCiGNsKhK8i584bLD/1v9e67x6YZ4AQZ5heN67jjwpB2un7XFf98KfQyh/Kyb6WQq/LRMSbX8BzN16q/9rjJk7DaP4Q/iICahNTzhPjLvhOvu2f28I3rt2qfnTWuIScNjjdjknMQtXShXmkAjmZKkJTFLqDhPMbVFSLrN6nmC7K4cnCOX++y3lH1mgDNN3Kt4i8tjMBrdYMIXg4AF+21laXAVxYQrcv+kBf+sD1jl83BI4eohxkZzKF8yeL5/5zG4gfrxfeu/tq7b8liYhtcfhEQvLR8TZB4LLWMMGNONcjDp/OkISo7C527KyuVwr5SLjrcvmRIWNBDgSPfk8HVv5wdcOnVT442NqU3aWm8pOvh28akiENuGI6maaEGX7t5jW4bpkzBrLjZWF0/gFj8zc72N6Z44WckPrzABO8MVjDoK6MQFwKgAtFDg8X8WdSzr5olnNMqRIxjTuHsIQyfMN2dQv/nZXEcmbM9ExWVeWodlGXh12FRuWf/qXddsy2OvUmzcjMA/PNezg4a/Mux/23XS7dOyCNyFzhj0RvK6pp6MNvw//waeQHfsfCpcrTZ4+Le5UQ1mSJtUKcIxUfgZKdiGVIsCMVDAaeaUD/3hJadpHYfFTiCTRxdHuIO3hq/S74YkPtUm4qD82mE/umWmKDO/54cxKPCUoEtu+Div96LHRNvf/YqlyXGxo42pW/vxN+8J1V2r9zB0HfnGzpYo9IEotKjRXb9tDCg0fYeqsmgRXfsn9gvcuumS3O8rcy/CJkoNxLGkxhUh4D1QcQrBbAV0HMcD6zA508Hle5W4TirQwS+iCn92Zm8SRBu5Rtp1OAj9aFNuwshBUczvU/wvu/erAhcdZkYeKowfIkr4u5a+ohuGyt/urrH4df9AUt7+CxKGYxuSM17Md0Ko+WNbFfvxQpLycBJk05hUmFNWzz2kPaGz9Wa8t4vYdeUm6ZPMa7LSMNeqnHmO84b0t2rpornosICimD7MiwfQ/3T3hSKCRlEvCj7VVVKKLeSGHIVGrWawvx1CpfgBjPva0+FjmnaFC/dh1b8dMWusUbry2rUoy9h+voTn6pLW3GBOBMrzDtzqmuheecKeamZqEqFcdM3ZT7CEKVQsYVe9yXLt8krlq4Tb21rJrtueMvwVvefDTudYdkSK2qbZbn0wIqIg3MKHBT0ggXMXFpFOL7EvOaHqIQ9jNbbWsbeVwCPL44vHjrHrYc/5WnpMu/vXi088YRmWRMMo6EQACgrAKqthRqX79foD1d7Dc2Hq/NLgc4L1W69el5rufHTmMgxBuNMz4n7pBxp+JwH8YgY4Q0PbO3/N0fVvrnrvyWvXnLn/yeVx6Mf1lC/UdvCQq2oQe47GXNkv2sCHFTXWbfZ6ZVYV3ZRdosHrxuAqu+g4NPvB6+Hf8V5k/yfHT9xeKstGEUxDhqPw+NjRBJnXRYumT6Jnnu0yuVm9Yc1hb9XLtdqkX0drLhT93keWrCOTqotGn4Rsjsq+kmZpA4nMFFCWJ8QHe9/MDnoYnvrmavAAkKC+91vuCQQQxrLZAxM3yI5QOOeiaQyCEqSSKSpNJG5uXg/lAAR37/uH8ujiDl7mmOT++5RZrl7KODEckCsp8ruJBB8N0nZBDyx1TXSzcsplU/VhvvHavtLuXggdkwaOLZzBVGQ4P9XLYOdp57vDzpFC6/ggxa9J04dW+VsfTdVfqiQNDwPzvf80JGH9IrqLSB/ewElNbC/8fTh/l1N4qFjTuNot88ErqspBK+H58pXnbnzc7Zzj4G6K3Es8ysISyim8KIGQQc7xl++JmYc5cCvHkPLH9pWfiD26+Q5/qC9LhRXbdM4JsavaS43lgZOffZBvbm9r3Bb/++wLl05gRpjIG9aW9ctC3klC2T+PWPtQ/veka9GidY7v2HWb8g1/UbRKCm7tgvzz+M1ynCM+9pb28r/PnMyy7Vgzn9z9/VW2QJXDfMlc7jZqXWSvicW0puJ4Fla+nmm/6o/g47Vx99vaSS7Zt7jzLhypnS9f9znfPJ4VkQr+Oo4EB3NhSP4ocvuoGfisjhR19VH/1gjf5y9PVnP9DvGDhI8V45w3FWWKPN3p8Di30zdeA3luub/rBIvT26761Rl09yKMPK7viLOnvjTu2me67xPD4skyY5JMtPwC05DWVZaSUof1uiPvnCu/rj0JjNexQpS1boLy7/Rl/+q1nSnVfNlGfnDSNDuCgI623PB+Kg8OAlB4ZPiPlF9PCSFdrHLy41FqAI8uPl+OwEaXRWPJkV5xCSyn1s9wNPhe/buJ1On3eR8+oRWWy4w+Z2Fa3TA6VQg3r+c68s07gqd1xXVcz02me8gAAACkxJREFU4CUr6MJP1vs/PDNPnDVysJSdEk/zqurJpgOlhu/r79lnVXV0f1vaqQ/AgYXv6XfwctpI8cKnbnU8fHounKpqzSF24YgQiAU8N6052+k4D3CTfe8hdvj7PTT/0/XashXf0n8HFVNqytP6O268LE+aP3qoOLRXirXuQ0dVsvywCzbt0lfdeZ/yMKTSqlOHiuNkSRB37DNKtuUbnzcEoc3rOGKa/OcPQunyDcZiLK1eT/XA8GF95FkZvZgrPVE+N8UNveIcPDHbuo5KPgRUBkEsxXVsVVmdsVsJENoyWkzQNn5nZXCZTuXMYIgW1zSwn3D2lwpLQd21X/8MAd4TUqE2+p7bJrneuvWXjsuShxggeo2mnGIsWfjxRpUJ06ds8Ez96/Lw3xa+py7oKAYnOrvS7EO/XmTMvPHOhyYOEi9M8giybGenmypRJDM9omoxyxXJNDg1KcOA7DwBh2rTB+MigJvSb70PW1btUn6Hp46bR+aSoPevrxbOGzCGgqKwxmz6RkJOjstiMC6dOB7r67xHf42qK4u1BzvS4RMNMBuQSMY/f4VnRWaKkKDwtWyIomrrrDyVweRNYidF26oeD//Eo0rX9zQeuDCazSnWrQwWTPE89ssMeu+eWrZ5W1l46Y4jxvIahR08+hVQbOiscuVO9mbeGHZDq84gZmXL8+cOnmrAXTWuu3e8on1coUC7syxPeH7wtOHynEH9pYSAYgCRrcCnSayJezlHcUdNr3TulrQSop3xdrWWgDCe/0sgOYNCoEKMzxxIzpkxUD6nOkiDOyvp+q8PKu9sLqdLDMoCjTeg7f3Su6E/Xzkz8Zq0RNWt6cdevkAR5DNmMNdlm50PvvCtemF7+3tCAU6Jg8Hjs8SLqEDNYGUjRS0P4OB6khlkjmPgTLXsU62egRGyohcRkzWaKJpZGWNF8NcYUHNANOskOInnF5nSzDMHeGcebKCPri4Kv73igPZXf5gd4mZhSRXsf2SR7w+L7vf+mVLdNB5aI/4+7kQG581wnbX4WzUxBKSuPe65EwKwW4a435/jfGLOWGmemwlxYb0FwNAkd7kGwB00qp+CI4mBq78DvCM9oJaqoJYroPsMM8AZrZtyGS25KIycBVC5l8LBLdayL4NZ2ddZCUL6DXnu+ecPcf7urV3Kw6uLtGf5vW98bjyblhwc+cBvXde58X5Fba5nR/ReB75rDdHztQ6s4I8xwHwXAkYeu9L7wZxxZLofB6m/lvIcCnC4mWXl2hNMo1OIWWsmKvYIEA6gmAhqECeEwZXpwuIFrTIISlkQJz3ulzCQs80J0AoVIefytNWkDNR3VxKoK7Gc82gvYGGQ5iEJ88d7nhnfT5v94tbgnXUq7HrmLX3e1t3KJwuule4fP1LIczubTGwuOlADqXv94/CrLy/THsbXCrY3kyPmHDw2E86fkSdPV2gYRBdyGo/lo5olovHh8FKT+8Ihe12cLSrM7QmwN1UHCNSX4oy+LwDx/YPgHSCbC78lN364OKyPQlxrQFO60mhEhbfjTQYYkMegrpRFLQlFi4Z/BAR6WqY8vbc3/stH1vqm1oXJnrXb9KVYPhk5SMgbM1Q4O6Mv6VfnY3THXvbZj/uNn3xBKO5o/2MOcJwkJLgEA3SbM7w4eYUDVkSYA+nwMAQERQJyqxrkTiDLY2ZmrUuWR67mEIGaYgKyK2w53Hvh0PXwCZBaGe22EstsD14twlG8jTQurWUttI4gai8jU4S0S0Z47lv8Q/A6+5Kyq5Bu4qUr+x9jgBn08zjPbKhmkDDQ9tEi0LxELxAUncilqQg+3qEFGYQa8IhDP+LN4mBzXVcNCuY1WtSkIxOxCUS+oj6Mxi9fD8Tb56OEGkeDzElDs7l/gtjXfgJ0PomrdYohwNZLD+ktDQnWCSDV8LXHzPINuMHSNQ3LYW7YHMuHP186y1P/dVSOuehQGojJ8RoP0NhOXt5y48JCvvZNs5YSRIKcZtDTXupJGLFle8u3Y1AT4nfHlmIIMGoAIqRnJ7IzeAZksJaYAPbqy3DGt0WmHY2ILFszV2WCPXvbKzm9SdakpyFXqgHUDnwoc32CCX4ENInnBDNLJPAUCw42YRGtxPJNt+RiLo9zksiIPh44pSLIfowVCjEVEZoB9SFDqJYkSOBWkYH8EqyzJiFXnL3or4WBQewIcSQOF1k3zLnaGW+JEk2lphhQ6hF0PxcbllznH8AIQfO1yFEfMZr4+ujBicLgh6YmfPHAVw3jalUoiwUGMQUY+xn8vEB54/Qc94NmFo65DwFB+WrF1jiHSlEbbpgg61a0I7KRhlki11nTOuMI8Dw/QrTdiVxm882U2koqvuDQRNLv0lz3E6/+EJrX5QDACdAiPt2tPTSgt5B84wzHLULEC0aiwARo3IeHg8kNEHN9cdiSu9GOmMhUxK+Z644VYmoefELkHM3FSGQfibY6jHl4KzfNNU6CEOgxmOxOiCW3aJ16a2XIqJ4/x7UgI4m5TAsLZQCjVtZPy7UqJtgOeyGgYgMatic1ezU8l8sc4MbzRtN+PZEtEJphFQn3t3wW1j/i1wNtTJ1oN50wX8T7W/Q/bCsKLb99jnzfBZPJhXH4ZJ00uSUZax6k5FzNIxF8FT1f1GKKCrAiIo2iglpaCN8CjOerOdz2h9Cb1MCIAcMXLzbb9cQmERvdW62usP7relXthDp7iqqMTfMXG3Ne+5KceeMcxz2zJwsXJicJqAEwU1UDsTnInCJbfDnj7N2jUH6HgwQUPzNFAxcLXFw0ymtbZkf26Pm5Qc9VtRCVoLRBa8Wt2TXULdsZ7Cxi6255Tl2X+yFMnTtVvnTuL+Srh2RAMg8mcp+B0crQ5sRTmziX8kWHfILUFWb6KxQ0LgQ/MbecYYplFVK9KeunccX9UbowIMAilNTzpQKxoW7dFCn/IHyd/y/t6+eW6k9OGEnOOX+yfMnUsWRaVl8x2e20Ep25SODcTaNUOc7Jkc01dASycecSzuGKFVeDNqxxdMkC7K1UqsoVOBKrPnb7rlOc/CFWtmoLe2PVFvWNeA/0z80WT5kymsw6fYR4ximDhJw+SSTZxc1eYumvir2zFF/dyeWzKXdVS+swzetjgGtKDW7ECJZat6eGFi7cGpiv0ebxuq6kkwLgaPIFoWTzTwYWntChQ4IX+uZkCqcO6kdyTx0qnZoSz/oO7i2NjZPBiXObR0QOdlBrEhORgyV+lEgjwNE4c5XMF2bBonq6f8Nh7ZOvDoafC+ltjxB3hE46gFtSQwDKN+fTzzbnw2dLVltKscepJXmdLKl/sjgp1c3D9aAnysK0JEnIcgBp1Ps4uAEEvMxnbERgC+pUJh9qMDbUKTyq0YnFIe2gkx7g1iiostqgCrWVDUb0Mqsl3fZCP0P/kQD/J1EPwDGmHoBjTD0Ax5h6AI4x9QAcY+oBOMbUA3CMqQfgGFMPwDGmHoBjTD0Ax5h6AI4x9QAcY+oBOMbUA3CMqQfgGFMPwDGmHoBjTD0Ax5h6AI4x9QAcY+oBOMb0/2+soREn0feZAAAAAElFTkSuQmCC" x="-32" y="-44" width="64" height="64"/>
+    </g>
+    <text y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#fbbf24" letter-spacing="1.2">RANK #1 · GOLD</text>
+    <text y="50" text-anchor="middle" class="mono" font-size="9" fill="#a78bfa">LEAGUE CHAMPION</text>
+  </g>
+
+  <!-- Footer strip -->
+  <line x1="20" y1="173" x2="540" y2="173" stroke="#3b1d6a" stroke-opacity=".55"/>
+  <text x="24" y="194" class="mono" font-size="10" fill="#a78bfa">1,533 yearly events · Capability 46</text>
+  <text x="536" y="194" text-anchor="end" class="mono" font-size="10" fill="#c084fc">tryhackme.com/p/abdurrahmenneji</text>
+</svg>

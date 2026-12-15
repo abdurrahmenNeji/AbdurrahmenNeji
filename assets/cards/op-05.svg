@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" role="img" aria-labelledby="t">
+  <title id="t">Wazuh SIEM, Pentesting &amp; ISO 27001 — SIEM threat detection, web audits, ISO 27001 SMSI, risk &amp; BCP labs.</title>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150d2b"/>
+      <stop offset="1" stop-color="#0d0818"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="corner" gradientUnits="userSpaceOnUse" cx="400" cy="0" r="220">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><rect x="1" y="1" width="418" height="158" rx="14"/></clipPath>
+    <clipPath id="rc"><circle cx="376" cy="50" r="19"/></clipPath>
+    
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <rect width="420" height="160" fill="url(#corner)"/>
+    <g transform="translate(372 118)" fill="none" opacity=".15">
+      <circle r="54" stroke="#a855f7" stroke-width="1" stroke-dasharray="2 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="#3b1d6a" stroke-width="1.2"/>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.6" pathLength="1000" stroke-dasharray="110 890" stroke-linecap="round" filter="url(#softGlow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="7s" begin="-4.0s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="26" width="3" height="40" rx="1.5" fill="#a855f7" filter="url(#softGlow)"/>
+
+  <text x="22" y="30" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.8">OP-05 <tspan fill="#a78bfa" font-weight="400">// SOC · GRC</tspan></text>
+  <circle cx="376" cy="50" r="22" fill="#1b1138" stroke="#3b1d6a"/><image href="data:image/png;base64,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" x="357" y="31" width="38" height="38" clip-path="url(#rc)"/>
+
+  <text x="22" y="58" class="sans" font-size="17" font-weight="700" fill="#f3e8ff">Wazuh SIEM, Pentesting &amp; ISO 27001</text>
+  <text x="22" y="77" class="mono" font-size="10.2" fill="#a78bfa">Wazuh · Kali · Burp · Nmap · OWASP · SMSI</text>
+  <g class="sans" font-size="12.8" fill="#e9d5ff" opacity=".88">
+    <text x="22" y="100">SIEM threat detection, web audits,</text>
+    <text x="22" y="116">ISO 27001 SMSI, risk &amp; BCP labs.</text>
+  </g>
+  <g class="mono" font-size="9.8" letter-spacing=".3"><rect x="22.0" y="128" width="50.5" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="47.2" y="140.5" text-anchor="middle" fill="#c084fc">WAZUH</text><rect x="79.5" y="128" width="50.5" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="104.8" y="140.5" text-anchor="middle" fill="#c084fc">OWASP</text><rect x="137.0" y="128" width="76.5" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="175.2" y="140.5" text-anchor="middle" fill="#c084fc">ISO 27001</text></g>
+  <path d="M389 132H399V142M399 132L389.5 141.5" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
+</svg>

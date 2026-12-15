@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="t">
+  <title id="t">Throughout Heaven and Earth, every system leaves a trace.</title>
+  <style>
+    .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .breathe { animation: breathe 5s ease-in-out infinite; }
+    @keyframes breathe { 0%,100% { opacity: .7; } 50% { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".7"/><stop offset="1" stop-color="#05030a"/></linearGradient>
+    <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7" stop-opacity=".55"/><stop offset="1" stop-color="#05030a"/></linearGradient>
+    <linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1d6a"/><stop offset="1" stop-color="#05030a"/></linearGradient>
+    <linearGradient id="w4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#110b22"/><stop offset=".45" stop-color="#0d0818"/><stop offset="1" stop-color="#05030a"/></linearGradient>
+    <linearGradient id="edge" x1="0" x2="1">
+      <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
+      <stop offset=".25" stop-color="#a855f7"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset=".75" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="tg" x="-10%" y="-60%" width="120%" height="220%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
+      <feFlood flood-color="#a855f7" flood-opacity=".7"/>
+      <feComposite in2="b" operator="in" result="g"/>
+      <feMerge><feMergeNode in="g"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="fadeX" x1="0" x2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".14" stop-color="#fff"/>
+      <stop offset=".86" stop-color="#fff"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <mask id="edgeFade" maskUnits="userSpaceOnUse" x="0" y="0" width="1200" height="140"><rect width="1200" height="140" fill="url(#fadeX)"/></mask>
+  </defs>
+  <g mask="url(#edgeFade)">
+  <path d="M0 46 Q150.0 30 300.0 46 T600 46 T900 46 T1200 46 T1500 46 T1800 46 T2100 46 T2400 46 L2400 140 L0 140 Z" fill="url(#w1)" opacity="0.6"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="16s" repeatCount="indefinite"/></path><path d="M0 58 Q100.0 40 200.0 58 T400 58 T600 58 T800 58 T1000 58 T1200 58 T1400 58 T1600 58 T1800 58 T2000 58 T2200 58 T2400 58 L2400 140 L0 140 Z" fill="url(#w2)" opacity="0.55"><animateTransform attributeName="transform" type="translate" from="-1200 0" to="0 0" dur="11s" repeatCount="indefinite"/></path><path d="M0 70 Q75.0 58 150.0 70 T300 70 T450 70 T600 70 T750 70 T900 70 T1050 70 T1200 70 T1350 70 T1500 70 T1650 70 T1800 70 T1950 70 T2100 70 T2250 70 T2400 70 L2400 140 L0 140 Z" fill="url(#w3)" opacity="0.85"><animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="19s" repeatCount="indefinite"/></path>
+  <path d="M0 84 Q150.0 75 300.0 84 T600 84 T900 84 T1200 84 T1500 84 T1800 84 T2100 84 T2400 84 L2400 140 L0 140 Z" fill="url(#w4)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="24s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 84 Q150.0 75 300.0 84 T600 84 T900 84 T1200 84 T1500 84 T1800 84 T2100 84 T2400 84" fill="none" stroke="#a855f7" stroke-width="1" opacity=".55">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="24s" repeatCount="indefinite"/>
+  </path>
+  </g>
+  <g class="breathe">
+    <text x="600" y="129" text-anchor="middle" class="sans" font-size="16" font-style="italic" fill="#f3e8ff" letter-spacing=".6" filter="url(#tg)">“Throughout Heaven and Earth, every system leaves a trace.”</text>
+  </g>
+  <text x="600" y="107" text-anchor="middle" class="mono" font-size="9.5" fill="#a78bfa" letter-spacing="4" opacity=".8">◈ END OF TRANSMISSION ◈</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="160" viewBox="0 0 420 160" role="img" aria-labelledby="t">
+  <title id="t">Library Management System — Java JSP/Servlet &amp; MySQL platform for books, authors, loans &amp; categories.</title>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150d2b"/>
+      <stop offset="1" stop-color="#0d0818"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="corner" gradientUnits="userSpaceOnUse" cx="400" cy="0" r="220">
+      <stop offset="0" stop-color="#7c3aed" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="c"><rect x="1" y="1" width="418" height="158" rx="14"/></clipPath>
+    
+    
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="softGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+  </defs>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <rect width="420" height="160" fill="url(#corner)"/>
+    <g transform="translate(372 118)" fill="none" opacity=".15">
+      <circle r="54" stroke="#a855f7" stroke-width="1" stroke-dasharray="2 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+  </g>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="#3b1d6a" stroke-width="1.2"/>
+  <rect x="1" y="1" width="418" height="158" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.6" pathLength="1000" stroke-dasharray="110 890" stroke-linecap="round" filter="url(#softGlow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="7s" begin="-3.2s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="26" width="3" height="40" rx="1.5" fill="#a855f7" filter="url(#softGlow)"/>
+
+  <text x="22" y="30" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8" letter-spacing="1.8">OP-04 <tspan fill="#a78bfa" font-weight="400">// JAVA · JEE</tspan></text>
+  <rect x="354" y="28" width="44" height="44" rx="11" fill="#1b1138" stroke="#3b1d6a"/><image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAB4AAAA4CAYAAADqxUiJAAAACXBIWXMAAAAAAAAAAQCEeRdzAAAJrElEQVR4nL1ZeVCV1xX/fe997/H2x6YihACKUBXiVpViNRjNTMY2VZNox1GsiTVRU6N1iZpp/9BUjdFqXLqlbWJsmgHjTHU6xmVqMtKYiruAC3GLqIAKAm9fv9dz7uOxjDzBGcKZuXzwfffe3z3n/M6591ykEAm6QYJ37yLk9ULu169L/eXuABVC6/ce+ALyol/1MLCiIHDpUpe7dxtwoLISIZez54Hdn/4Tcm5uzwK7i/fAf/YszGvW9Byw9z9HYX/nHRgXL4Y6Pa1ngD1798K2chW0z42H8a1F7b6FnORvWYYUE9ONwBQ6jo0b4dyxEzEEat22reVT4No1+I4fh5yeDk1+ftQpnhhYefgQtuXL4f3iIHTTp8GyaZPQKnjnDpzbtyNkd8C4cEGnRHsi4GBVFZrmz4e/rBymFStgXLZUvHfv2UMWeB/6l1+GiSwBSep0ri4DK3V1aHqDQCsIdPVqGN9cKN6zlo4tW2F5dy30hYVdVqLLwKyR//x5Yd4IqPfwETg2bYZh7twnAu0ysPLgAXwlJVAlJMBIWkfEtXs3JI0GuqlTnwi0y8DM4lAwCFXfJKj7h3efkN0uCAWVCiEi3PcCrOrdGxpiaeDbSmJYULyTDAao4mKhEOFYc+34gu4HZuEQaSicjUBZGTR5eYBajZgJExG4UAbf11/D9fHHMLz6avcDa0aOhGHePDh27EAcA5MY5vwC3oMHyRLfwvWnPyNm4kSoU1O7F5jFRHFrW74Crl27CHQOJLMZ5vXr0Dj3lwjWPRD78fcCzGLZ+B7s6zcIEHnQIGiGDkVMQQE8+/fTJpHe5Xk6BeYDmcsXRIysgqyShG9NK5bDf/KkYLvIUnT60M8uhJyd/cj4miYvKu+7IKsl5KVZxfOxwMdvNuKbm00wa1UYmmzGkKfMkLVq8U3S6aAdN078rtAhT87N6ZBY/qCCWpsXLn8Qfzx2B7caPCguzMWgJGN7YFbgo9JqbCmpgo8GFc3KwYhUy2Mtooq3wvDaa8IyTW4/AflES7ZokdXHiGE0fhh9mzQoETmbTmDmZxdx9tej2gO7aWX7Lj5AZZ2bTCvhN4duIC1Wh3iDDINGDbWKwlihfgEFHr8CuzcAGz1dngB89E5Nruhl1GB8Zhx++PSjC570gwRsOlaF+w5fe2ADmfLfc4fgHq34er1LmKbO6RfN7g0iSCZhF2nI371MGgzopScgLfqYtUixxoinodkdHUnJjUYMJiv0Nmk79nEfMhO3/AzgLoGnxOkea+6uyLaS2yitsuGrBcMFH6OSy0umG7vzjDDz36YPhFUnQ6dRQcP2bpZAMCQYX+fyo4oWeP6uHYOTTHg+O77dXO9/eQt/P1mNL+cPRwG5gSUqMIdOXpoFH52qQdq6b2COUVNjXzO4BFqXAG0i/9rI16C/DdSnoF8sMuJ1yOxlwHf1bhSdqyXfq3BqyUhYdK1wUYGZKNunZuO3z2fgQrUDZTUO1FBo2AjIT5pqSXOLTk2+1hKQHpmJeqTTM1YfnlJpLsneHJsqFvyIYtGAI8ITj82IxcSs+M66thMVOTI9QR/1e6fAMz+twB3KPhsm9UeSOQZm0lJHrGaCeAMhNDT79/J9J0ZSzI6i7NQV6RQ4iULks9O1GLO5FIQII/mRY5qB3RzLZHpwI6dbEw3YOSULs0b2fTLgqw9cgpkSueeZZJPIPL+fnIW5o1Nw8Eo9Tt624XajRxBKYTJZVSIms4lIoylhjCZtn44Seuxy9jtzpwX4IhGHs5SFtFn041RkE6BR2xo2nFu5RUQQJ8Snns6PsRHZV35fsHpCM1dkZmrejtNw3HPhxTEpZDUFbgoTI4UNoszLxIn2jcXJse3wU+ZzCysyB5ItMZiS21toHlRCkBMp5e0gv7ApK2qdmLKrTIRKAiUO/pZIuTeOQsTU7Fs2FePyBAFK3C7O1ZTj7Z4gHATIiYcNEUvaZZEL8ikiZgxPEqn0q6sNuFzrwOv5T0HmZDBnVLJoLMzSe3YfqskS9fT7Q1cAje6A2BAYhMEiWnMm43Dj7NaHnn1JK268WC1tMg00tpzcuOHodyIXDKBYf/u5dLEnP8LqOINGNDY1p3urVoY6QUIMd1aHDwMRK/PWySHFi2qgxd2gPZwXXUuN/+YNhRcyijLgvLyUdsSLGk6plIUSSQvemVjzRtbe7YOTdikG5OzFvpJIc07ffEIZwOwmZrPGvc1sCU1UHjw2jvXkl1Ru3bA7dQzs9yNYXS3KTVVSUreDRAXmUuThSy9Bk5OL2H/s7jlgURt5vAj5fD0C2grMQnumaG1Eqa+H0tgISSZmp6SIOw3OlVywcV8+0Ld2VqDQe+4rGcNZLuRyiUozFCCGJyZCslrDyvHVY0er8ZdXwLFmjbgBCHk8lCloYFaWKL75isFGhbmfaqhYqijkzMzwmFOn0LhgIQyzZ8O4ZDFsq1aJmirkdAkgBjW88Tr0kyfDU1raMbBEiViT/yMxgSo2Fr4TpXC8twH2te8i7vM9kAcPhvvzvVQz/7cFOHDliuCKOjmciNREUtPKlVCnpVEZ2wA7jXf8bh20VIPpX3ihY2DWytTm8kTOyaHq/zACZAG46eg7fjycH2wj4GN0pg4f5P2XLkNltbRcuhiXLGk3p+HObdhWvI3AzZti4dHjmAjnP3cOgcuXxZ2V8rBeVP8hCj154EDIZHr/+QtQKAxVpGWgvJxqpwzI/TJapgjeqhJzKA0N5AoqefjOq/lI1CGwUlODpmXLyHyVkAcMgGQyiWskUOkiNmLKVtox+XDu/AN8Z85AGwrfb+l/Pj08OYlj82Zxv8mmV/XtC6W2FhKTV3pM7cTVoP/sOcQVF0EzZIh41zBzFoLXr7f00Y57Fs6/fAj//07QCcSDkNtFhfoE8c176BCcW7YKHxsXvyXeuYuKYVu6tNV94mfkXopXRAxm8/JKI6DC8nxF2Ob+SjPkGUEc3+nT4opC7p8pincWf0VF2Cp5o1vHU1i2Hd+SQMIlJ0Sscp3rPXIEjvXrBbE8+/YjePUq0CZuOYa1o0bBXVwsxrJmkfiV+/UXLnFs/QCGwkLhZ8+BA6LEjdyhCGD+XwIosFXkSxbTqpW0bB88/9oH6fAR6Ka9Iu4svUePhgc3i+6nP0Hg+jVIej30r0xrff+zF8XFOYPZKR9oRoyAZf06OD/8K1RxbSoJ37ESkY1YO/GSYjP2k0+gNDWJWjhyA6ufNasdF7QFBYin9oiQ1UyrV4VvdEnzSIbTUhi2dPEUFQkGysOGQT9jRrvxKmvXzsjRJGL6jkQOVt0WK7GsXSNu7npK/g9rQfjjntN00wAAAABJRU5ErkJggg==" x="360" y="34" width="32" height="32"/>
+
+  <text x="22" y="58" class="sans" font-size="17" font-weight="700" fill="#f3e8ff">Library Management System</text>
+  <text x="22" y="77" class="mono" font-size="10.2" fill="#a78bfa">library-management-system-java</text>
+  <g class="sans" font-size="12.8" fill="#e9d5ff" opacity=".88">
+    <text x="22" y="100">Java JSP/Servlet &amp; MySQL platform for</text>
+    <text x="22" y="116">books, authors, loans &amp; categories.</text>
+  </g>
+  <g class="mono" font-size="9.8" letter-spacing=".3"><rect x="22.0" y="128" width="44.0" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="44.0" y="140.5" text-anchor="middle" fill="#c084fc">JAVA</text><rect x="73.0" y="128" width="37.5" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="91.8" y="140.5" text-anchor="middle" fill="#c084fc">JEE</text><rect x="117.5" y="128" width="50.5" height="18" rx="9" fill="#1a0f33" stroke="#3b1d6a"/><text x="142.8" y="140.5" text-anchor="middle" fill="#c084fc">MYSQL</text></g>
+  <path d="M389 132H399V142M399 132L389.5 141.5" fill="none" stroke="#a855f7" stroke-width="1.5" stroke-linecap="round" opacity=".85"/>
+</svg>
