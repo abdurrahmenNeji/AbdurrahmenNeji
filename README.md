@@ -239,7 +239,7 @@
       <br/><sub><i>“Saving Energy, Time, and Money by Improving Citizens’ Lives Through Public Services Digitalization”</i> — rethinking public services through citizen-first technology.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://www.facebook.com/photo/?fbid=122137087197072637&set=pb.61582179131514.-2207520000"><img src="./assets/media/book-qr.jpg" width="100%" alt="The Invisible Santa — Abdurrahmen Neji book writing QR"/></a>
+      <a href="https://www.facebook.com/photo/?fbid=122137087197072637&set=pb.61582179131514.-2207520000"><img src="./assets/media/book-qr.svg" width="100%" alt="The Invisible Santa — Abdurrahmen Neji book writing QR"/></a>
       <br/><b>Writing &amp; Storytelling · <i>The Invisible Santa</i></b> — <a href="https://www.facebook.com/photo/?fbid=122137087197072637&set=pb.61582179131514.-2207520000">ISG Cultur'lab ↗</a>
       <br/><sub>Beyond security &amp; code, I love creative writing — scan the QR code or click above to explore my piece <b><i>“The Invisible Santa”</i> (عبدالرحمان ناجي)</b>.</sub>
     </td>
@@ -248,7 +248,7 @@
 
 <p align="center"><img src="./assets/energy-divider.svg" width="100%" alt=""/></p>
 
-<h3 align="center">◈ UGTE &amp; STANDING WITH PALESTINE 🇵🇸 ◈</h3>
+<h3 align="center">◈ UGTE &amp; STANDING WITH PALESTINE ◈</h3>
 
 <p align="center">
   <sub>Through <b>UGTE ISG Tunis</b> and every community I serve, I believe in standing up for justice, dignity, and helping people — always.</sub>
@@ -277,7 +277,7 @@
   <img src="./assets/quote-shinichi.svg" width="100%" alt="Shinichi Kudo quote: Do you need a reason to save someone's life?"/>
 </p>
 
-> 🇵🇸 **Full Solidarity with Palestine** — Never stay silent in the face of injustice. Stand for humanity, help those in need, and **boycott products and companies that fund or support the killing and oppression of Palestinians**.
+> **◈ Full Solidarity with Palestine** — Never stay silent in the face of injustice. Stand for humanity, help those in need, and **boycott products and companies that fund or support the killing and oppression of Palestinians**.
 
 <p align="center">
   <img src="./assets/footer-wave.svg" width="100%" alt="Throughout Heaven and Earth, every system leaves a trace."/>
