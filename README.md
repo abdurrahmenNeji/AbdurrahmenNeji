@@ -12,13 +12,16 @@
   <a href="https://github.com/abdurrahmenNeji"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3200&pause=1100&color=C084FC&center=true&vCenter=true&width=800&height=46&lines=There%20is%20always%20only%20one%20truth%20%E2%80%94%20%E7%9C%9F%E5%AE%9F%E3%81%AF%E3%81%84%E3%81%A4%E3%82%82%E3%81%B2%E3%81%A8%E3%81%A4;Master%27s%20in%20Information%20Systems%20Security%20%28ISG%20Tunis%29;ISO%2027001%20%28SMSI%29%20%C2%B7%20IT%20Audit%2C%20GRC%20%26%20SOC%20%28Wazuh%29;Co-Founder%20%40%20SecuriNets%20ISGT%20%C2%B7%20QA%20Automation%20%26%20Builder" alt="There is always only one truth · Master's in Information Systems Security · ISO 27001 &amp; GRC · QA Automation"/></a>
 </p>
 
-<p align="center">
-  <a href="https://raw.githubusercontent.com/abdurrahmenNeji/AbdurrahmenNeji/main/assets/media/detective-conan-theme.mp3"><img src="./assets/soundtrack-bar.svg" width="100%" alt="Click to listen — Detective Conan Main Theme Soundtrack"/></a>
-</p>
-
-<p align="center">
-  <img src="./assets/quote-detective.svg" width="100%" alt="There is always only one truth — That's what a detective is (Sore ga tantei sa)"/>
-</p>
+<table align="center">
+  <tr>
+    <td width="58%" align="center" valign="middle">
+      <img src="./assets/quote-detective.svg" width="490" alt="There is always only one truth — That's what a detective is (Sore ga tantei sa)"/>
+    </td>
+    <td width="42%" align="center" valign="middle">
+      <img src="./assets/media/detective-shark.gif" width="350" alt="Shinichi Kudo — That's what a detective is (Sore ga tantei sa)"/>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <img src="./assets/terminal-dossier.svg" width="100%" alt="root@void:~# cat dossier.yml — Abdurrahmen Neji dossier"/>
@@ -36,7 +39,7 @@
 <p align="center"><img src="./assets/energy-divider.svg" width="100%" alt=""/></p>
 
 <!-- ══════════════════ OPERATING PROTOCOL + TRUE DETECTIVE ══════════════════ -->
-<img align="right" width="290" src="./assets/conan-truth.svg" alt="True Detective — One truth prevails"/>
+<img align="right" width="310" src="./assets/media/conan-aura.gif" alt="True Detective — Conan &amp; Shinichi"/>
 
 <h3>◈ Operating Protocol · <i>True Detective</i></h3>
 
