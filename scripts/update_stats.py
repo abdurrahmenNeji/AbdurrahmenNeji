@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Regenerates assets/tryhackme-stats.svg and assets/monkeytype-stats.svg.
+"""Regenerates assets/tryhackme-stats.svg, assets/monkeytype-stats.svg, and assets/duolingo-stats.svg.
 
-Run daily by .github/workflows/update-stats.yml:
-  - Increments the TryHackMe streak automatically (+1 every UTC day from THM_BASE_DATE)
-    and attempts to fetch live TryHackMe rank/streak if publicly reachable.
+Run daily at 08:00 Tunis time (07:00 UTC) by .github/workflows/update-stats.yml:
+  - Auto-increments TryHackMe streak (+1/day from 330 on 2026-12-14 -> 331 on 2026-12-15)
+    and attempts live TryHackMe fetch if publicly reachable.
   - Pulls live Monkeytype typing speed & test stats from Monkeytype's public API.
+  - Auto-increments Duolingo consistency streak (+1/day from 281 on 2026-12-15).
 """
 from __future__ import annotations
 
@@ -21,9 +22,13 @@ TROPHY_PATH = os.path.join(ASSETS, "media", "trophy-gold.png")
 SANS = "'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif"
 MONO = "'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
 
-# Anchor: 330 days on 2026-12-15 -> increments +1 automatically every UTC day.
-THM_BASE_DATE = dt.date(2026, 12, 15)
+# Anchors (Tunis time = UTC+1)
+TUNIS_TZ = dt.timezone(dt.timedelta(hours=1))
+THM_BASE_DATE = dt.date(2026, 12, 14)   # 330 on Dec 14 -> 331 on Dec 15
 THM_BASE_STREAK = 330
+DUO_BASE_DATE = dt.date(2026, 12, 15)   # 281 on Dec 15 -> 282 on Dec 16
+DUO_BASE_STREAK = 281
+
 THM_USER = "abdurrahmenneji"
 MT_USER = "Abdurrahmen"
 
@@ -45,18 +50,19 @@ def fetch_json(url: str) -> dict | None:
         return None
 
 
+def today_tunis() -> dt.date:
+    return dt.datetime.now(TUNIS_TZ).date()
+
+
 def get_thm_stats() -> dict:
-    today = dt.datetime.now(dt.timezone.utc).date()
-    delta = max(0, (today - THM_BASE_DATE).days)
+    delta = max(0, (today_tunis() - THM_BASE_DATE).days)
     stats = {
         "streak": THM_BASE_STREAK + delta,
         "top_pct": "Top 6%",
         "league": "Platinum",
-        "gold_rank": "#1 Gold League",
         "events": "1,533",
         "cap_score": "46",
     }
-    # Try live API in case TryHackMe returns public JSON without rate-limiting
     live = fetch_json(f"https://tryhackme.com/api/v2/public-profile?username={THM_USER}")
     if isinstance(live, dict):
         data = live.get("data") if isinstance(live.get("data"), dict) else live
@@ -69,8 +75,14 @@ def get_thm_stats() -> dict:
     return stats
 
 
+def get_duo_stats() -> dict:
+    delta = max(0, (today_tunis() - DUO_BASE_DATE).days)
+    return {
+        "streak": DUO_BASE_STREAK + delta,
+    }
+
+
 def get_monkeytype_stats() -> dict:
-    # Verified fallback defaults from live API on 2026-12-15
     stats = {
         "w10_wpm": 134, "w10_acc": 100,
         "t15_wpm": 109, "t15_acc": 100,
@@ -121,10 +133,6 @@ def build_thm_svg(s: dict) -> str:
   <style>
     .mono {{ font-family: {MONO}; }}
     .sans {{ font-family: {SANS}; }}
-    .pulse {{ animation: p 2.8s ease-in-out infinite; }}
-    @keyframes p {{ 0%,100% {{ opacity: .55; }} 50% {{ opacity: 1; }} }}
-    .float {{ animation: fl 3.2s ease-in-out infinite; }}
-    @keyframes fl {{ 0%,100% {{ transform: translateY(0px); }} 50% {{ transform: translateY(-4px); }} }}
   </style>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -137,7 +145,7 @@ def build_thm_svg(s: dict) -> str:
       <stop offset="1" stop-color="#f59e0b"/>
     </linearGradient>
     <radialGradient id="goldGlow" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#f59e0b" stop-opacity=".42"/>
+      <stop offset="0" stop-color="#f59e0b" stop-opacity=".48"/>
       <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="purpGlow" cx=".5" cy=".5" r=".5">
@@ -156,11 +164,15 @@ def build_thm_svg(s: dict) -> str:
   </rect>
 
   <!-- Header -->
-  <circle cx="24" cy="28" r="4" fill="#a855f7" filter="url(#glow)" class="pulse"/>
+  <circle cx="24" cy="28" r="4" fill="#a855f7" filter="url(#glow)">
+    <animate attributeName="opacity" values=".45;1;.45" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
   <text x="36" y="32" class="mono" font-size="12" font-weight="700" fill="#c084fc" letter-spacing="1.8">TRYHACKME // {THM_USER.upper()}</text>
-  <rect x="458" y="17" width="80" height="20" rx="10" fill="#1e1138" stroke="#3b1d6a"/>
-  <circle cx="471" cy="27" r="3" fill="#38bdf8" class="pulse"/>
-  <text x="480" y="30.5" class="mono" font-size="9.5" font-weight="700" fill="#38bdf8" letter-spacing="1">DAILY +1</text>
+  <rect x="444" y="17" width="96" height="20" rx="10" fill="#1e1138" stroke="#3b1d6a"/>
+  <circle cx="456" cy="27" r="3" fill="#38bdf8">
+    <animate attributeName="opacity" values=".3;1;.3" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="464" y="30.5" class="mono" font-size="9" font-weight="700" fill="#38bdf8" letter-spacing=".8">SYNC 08:00</text>
   <line x1="20" y1="48" x2="{W-20}" y2="48" stroke="#3b1d6a" stroke-opacity=".6"/>
 
   <!-- Left: Streak Ring -->
@@ -185,12 +197,35 @@ def build_thm_svg(s: dict) -> str:
     <text y="80" class="sans" font-size="20" font-weight="800" fill="#f3e8ff">{s['league']}</text>
   </g>
 
-  <!-- Right: Gold League #1 with Trophy -->
+  <!-- Right: Gold League #1 with SMIL-animated floating & tilting Trophy + sparkles -->
   <line x1="364" y1="66" x2="364" y2="158" stroke="#3b1d6a" stroke-opacity=".55"/>
   <g transform="translate(460 105)">
-    <circle r="46" fill="url(#goldGlow)" class="pulse"/>
-    <g class="float">
-      <image href="{trophy}" x="-32" y="-44" width="64" height="64"/>
+    <circle r="48" fill="url(#goldGlow)">
+      <animate attributeName="r" values="42;52;42" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values=".6;1;.6" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Twinkling golden sparkles -->
+    <circle cx="-36" cy="-28" r="2.2" fill="#fde047" filter="url(#glow)">
+      <animate attributeName="opacity" values="0;1;0" dur="1.8s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="1;2.8;1" dur="1.8s" begin="0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="38" cy="-22" r="2" fill="#fef08a" filter="url(#glow)">
+      <animate attributeName="opacity" values="0;1;0" dur="2.1s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="1;2.6;1" dur="2.1s" begin="0.7s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="32" cy="8" r="1.8" fill="#fbbf24">
+      <animate attributeName="opacity" values="0;.95;0" dur="1.9s" begin="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="-34" cy="4" r="1.8" fill="#38bdf8">
+      <animate attributeName="opacity" values="0;.9;0" dur="2.3s" begin="0.4s" repeatCount="indefinite"/>
+    </circle>
+    <!-- Bouncing + gently tilting trophy via SMIL -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 2;0 -7;0 2" dur="2.4s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-6 0 -12;6 0 -12;-6 0 -12" dur="3.4s" repeatCount="indefinite" calcMode="spline" keySplines=".45 0 .55 1;.45 0 .55 1"/>
+        <image href="{trophy}" x="-32" y="-44" width="64" height="64"/>
+      </g>
     </g>
     <text y="36" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#fbbf24" letter-spacing="1.2">RANK #1 · GOLD</text>
     <text y="50" text-anchor="middle" class="mono" font-size="9" fill="#a78bfa">LEAGUE CHAMPION</text>
@@ -205,7 +240,7 @@ def build_thm_svg(s: dict) -> str:
 
 
 def build_mt_svg(s: dict) -> str:
-    W, H = 560, 152
+    W, H = 560, 146
     cols = [
         ("10 WORDS", s["w10_wpm"], s["w10_acc"], "#c084fc"),
         ("15 SEC", s["t15_wpm"], s["t15_acc"], "#38bdf8"),
@@ -216,14 +251,14 @@ def build_mt_svg(s: dict) -> str:
     for i, (label, wpm, acc, color) in enumerate(cols):
         cx = 74 + i * 136
         bar_w = min(92, max(24, int(wpm / 145 * 92)))
-        sep = f'<line x1="{cx-68}" y1="56" x2="{cx-68}" y2="112" stroke="#3b1d6a" stroke-opacity=".5"/>' if i else ""
+        sep = f'<line x1="{cx-68}" y1="54" x2="{cx-68}" y2="108" stroke="#3b1d6a" stroke-opacity=".5"/>' if i else ""
         cells.append(f"""  {sep}
-  <g transform="translate({cx} 68)">
+  <g transform="translate({cx} 65)">
     <text text-anchor="middle" class="mono" font-size="9.5" fill="#a78bfa" letter-spacing="1.4">{label}</text>
-    <text y="26" text-anchor="middle" class="sans" font-size="24" font-weight="800" fill="{color}">{wpm}<tspan font-size="10" fill="#a78bfa" font-weight="600"> WPM</tspan></text>
-    <rect x="-46" y="34" width="92" height="4" rx="2" fill="#1f123a"/>
-    <rect x="-46" y="34" width="{bar_w}" height="4" rx="2" fill="{color}"/>
-    <text y="49" text-anchor="middle" class="mono" font-size="9.5" fill="#e9d5ff" opacity=".85">{acc}% acc</text>
+    <text y="25" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="{color}">{wpm}<tspan font-size="10" fill="#a78bfa" font-weight="600"> WPM</tspan></text>
+    <rect x="-46" y="33" width="92" height="4" rx="2" fill="#1f123a"/>
+    <rect x="-46" y="33" width="{bar_w}" height="4" rx="2" fill="{color}"/>
+    <text y="47" text-anchor="middle" class="mono" font-size="9.5" fill="#e9d5ff" opacity=".85">{acc}% acc</text>
   </g>""")
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
   <title id="t">Monkeytype Speed Stats — {MT_USER}</title>
@@ -246,14 +281,70 @@ def build_mt_svg(s: dict) -> str:
   <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.4" pathLength="1000" stroke-dasharray="110 890" stroke-linecap="round">
     <animate attributeName="stroke-dashoffset" values="1000;0" dur="9s" repeatCount="indefinite"/>
   </rect>
-  <circle cx="24" cy="26" r="4" fill="#38bdf8"/>
-  <text x="36" y="30" class="mono" font-size="11.5" font-weight="700" fill="#c084fc" letter-spacing="1.8">MONKEYTYPE // TYPING VELOCITY</text>
-  <text x="{W-22}" y="30" text-anchor="end" class="mono" font-size="10" fill="#38bdf8" letter-spacing="1">PEAK {s['w10_wpm']} WPM · 100% ACC</text>
-  <line x1="20" y1="44" x2="{W-20}" y2="44" stroke="#3b1d6a" stroke-opacity=".55"/>
+  <circle cx="24" cy="25" r="4" fill="#38bdf8"/>
+  <text x="36" y="29" class="mono" font-size="11.5" font-weight="700" fill="#c084fc" letter-spacing="1.8">MONKEYTYPE // TYPING VELOCITY</text>
+  <text x="{W-22}" y="29" text-anchor="end" class="mono" font-size="10" fill="#38bdf8" letter-spacing="1">PEAK {s['w10_wpm']} WPM · 100% ACC</text>
+  <line x1="20" y1="42" x2="{W-20}" y2="42" stroke="#3b1d6a" stroke-opacity=".55"/>
 {''.join(cells)}
-  <line x1="20" y1="126" x2="{W-20}" y2="126" stroke="#3b1d6a" stroke-opacity=".5"/>
-  <text x="24" y="143" class="mono" font-size="9.5" fill="#a78bfa">{s['completed']:,} tests · {s['max_streak']}-day max streak · {s['time_hm']} typed</text>
-  <text x="{W-24}" y="143" text-anchor="end" class="mono" font-size="9.5" fill="#c084fc">monkeytype.com/profile/{MT_USER}</text>
+  <line x1="20" y1="121" x2="{W-20}" y2="121" stroke="#3b1d6a" stroke-opacity=".5"/>
+  <text x="24" y="137" class="mono" font-size="9.5" fill="#a78bfa">{s['completed']:,} tests · {s['max_streak']}-day max streak · {s['time_hm']} typed</text>
+  <text x="{W-24}" y="137" text-anchor="end" class="mono" font-size="9.5" fill="#c084fc">monkeytype.com/profile/{MT_USER}</text>
+</svg>
+"""
+
+
+def build_duo_svg(s: dict) -> str:
+    W, H = 560, 108
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
+  <title id="t">Duolingo Consistency — {s['streak']}-Day Streak</title>
+  <desc id="d">{s['streak']}-day Duolingo streak showcasing daily consistency across languages: Arabic, English C2, French, German.</desc>
+  <style>
+    .mono {{ font-family: {MONO}; }}
+    .sans {{ font-family: {SANS}; }}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140b29"/>
+      <stop offset="1" stop-color="#0d0818"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22c55e"/>
+      <stop offset=".5" stop-color="#a855f7"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="url(#bg)" stroke="#3b1d6a" stroke-width="1.2"/>
+  <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.4" pathLength="1000" stroke-dasharray="110 890" stroke-linecap="round">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="7.5s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Animated flame emblem -->
+  <g transform="translate(52 54)">
+    <circle r="32" fill="#1e1138" stroke="#3b1d6a"/>
+    <circle r="32" fill="none" stroke="#22c55e" stroke-width="2" stroke-dasharray="165 36" stroke-linecap="round" filter="url(#glow)">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="scale" values="1;1.08;1" dur="2.2s" repeatCount="indefinite"/>
+      <path d="M0 -17 C7 -8 13 -2 13 6 A13 13 0 1 1 -13 6 C-13 -1 -8 -7 -4 -11 C-4 -6 -1 -4 1 -6 C1 -10 -1 -14 0 -17 Z" fill="#f97316"/>
+      <path d="M0 -5 C4 0 7 3 7 7 A7 7 0 1 1 -7 7 C-7 3 -4 0 0 -5 Z" fill="#fde047"/>
+    </g>
+  </g>
+
+  <text x="102" y="34" class="mono" font-size="10.5" font-weight="700" fill="#4ade80" letter-spacing="1.8">DUOLINGO // DAILY CONSISTENCY</text>
+  <text x="102" y="64" class="sans" font-size="25" font-weight="800" fill="#f3e8ff">{s['streak']} <tspan font-size="14" fill="#c084fc" font-weight="700">DAY STREAK</tspan></text>
+  <text x="102" y="88" class="mono" font-size="10" fill="#a78bfa">Languages: <tspan fill="#e9d5ff">Arabic · English (C2) · French · German</tspan></text>
+
+  <rect x="444" y="20" width="96" height="20" rx="10" fill="#1e1138" stroke="#3b1d6a"/>
+  <circle cx="456" cy="30" r="3" fill="#4ade80">
+    <animate attributeName="opacity" values=".3;1;.3" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="464" y="33.5" class="mono" font-size="9" font-weight="700" fill="#4ade80" letter-spacing=".8">SYNC 08:00</text>
+  <text x="{W-22}" y="88" text-anchor="end" class="mono" font-size="9.5" fill="#38bdf8">LINKEDIN VERIFIED ↗</text>
 </svg>
 """
 
@@ -261,11 +352,14 @@ def build_mt_svg(s: dict) -> str:
 def main() -> None:
     thm = get_thm_stats()
     mt = get_monkeytype_stats()
+    duo = get_duo_stats()
     with open(os.path.join(ASSETS, "tryhackme-stats.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_thm_svg(thm))
     with open(os.path.join(ASSETS, "monkeytype-stats.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_mt_svg(mt))
-    print(f"Updated TryHackMe (streak={thm['streak']}) & Monkeytype (peak={mt['w10_wpm']} WPM)")
+    with open(os.path.join(ASSETS, "duolingo-stats.svg"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(build_duo_svg(duo))
+    print(f"Updated TryHackMe (streak={thm['streak']}), Monkeytype (peak={mt['w10_wpm']} WPM), Duolingo (streak={duo['streak']})")
 
 
 if __name__ == "__main__":

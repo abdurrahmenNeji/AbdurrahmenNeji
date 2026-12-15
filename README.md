@@ -13,6 +13,10 @@
 </p>
 
 <p align="center">
+  <a href="https://raw.githubusercontent.com/abdurrahmenNeji/AbdurrahmenNeji/main/assets/media/detective-conan-theme.mp3"><img src="./assets/soundtrack-bar.svg" width="100%" alt="Click to listen — Detective Conan Main Theme Soundtrack"/></a>
+</p>
+
+<p align="center">
   <img src="./assets/quote-detective.svg" width="100%" alt="There is always only one truth — That's what a detective is (Sore ga tantei sa)"/>
 </p>
 
@@ -43,7 +47,7 @@
 - **`AUTOMATE`** — **Playwright** end-to-end QA frameworks & **n8n** workflow orchestration.
 - **`BUILD`** — Full-stack & mobile engineering with **Django**, **Flutter**, **Java/JEE**, **Svelte**, **TypeScript**, and **Odoo ERP**.
 
-**Languages** → **Arabic** *(Native)* · **English** *(C2 Proficient)* · **French** & **German** *(Strong Comprehension)*
+**Languages** → **Arabic** *(Native)* · **English** *(C2)* · **French** · **German** · <a href="https://www.linkedin.com/in/neji-abdurrahmen/details/connected-accounts/?profileId=ACoAAD84WrwB4wGlw3ju5skD5WXjOHdl1QnMZn8"><b>Duolingo 281+ Day Streak ↗</b></a>
 
 **Current objective** → 6-month **PFE internship** from **Feb 2027** in IT Audit · GRC · Cybersecurity · QA Automation.
 
@@ -176,9 +180,12 @@
 <table align="center">
   <tr>
     <td align="center" valign="middle" width="64%">
-      <a href="https://tryhackme.com/p/abdurrahmenneji"><img src="./assets/tryhackme-stats.svg" width="510" alt="TryHackMe Stats — Auto-updating Streak, Top 6%, Platinum League, Rank #1 Gold League"/></a>
+      <a href="https://tryhackme.com/p/abdurrahmenneji"><img src="./assets/tryhackme-stats.svg" width="510" alt="TryHackMe Stats — Auto-updating 331+ Day Streak, Top 6%, Platinum League, Rank #1 Gold League"/></a>
       <br/><br/>
       <a href="https://monkeytype.com/profile/Abdurrahmen"><img src="./assets/monkeytype-stats.svg" width="510" alt="Monkeytype Typing Velocity — 134 WPM Peak, 109 WPM 15s (100% acc)"/></a>
+      <br/><br/>
+      <a href="https://www.linkedin.com/in/neji-abdurrahmen/details/connected-accounts/?profileId=ACoAAD84WrwB4wGlw3ju5skD5WXjOHdl1QnMZn8"><img src="./assets/duolingo-stats.svg" width="510" alt="Duolingo Daily Consistency — 281+ Day Streak (Arabic, English C2, French, German)"/></a>
+      <br/><sub><a href="https://www.duolingo.com/learn">Duolingo ↗</a> · <a href="https://www.linkedin.com/in/neji-abdurrahmen/details/connected-accounts/?profileId=ACoAAD84WrwB4wGlw3ju5skD5WXjOHdl1QnMZn8">LinkedIn Connected Accounts ↗</a></sub>
     </td>
     <td align="center" valign="middle" width="36%">
       <img src="./assets/aura.svg" width="285" alt="Infinite Focus — One truth prevails"/>
@@ -274,11 +281,12 @@
 </table>
 
 <p align="center">
-  <img src="./assets/quote-shinichi.svg" width="100%" alt="Shinichi Kudo quote: Do you need a reason to save someone's life?"/>
+  <a href="https://www.detectiveconanworld.com/wiki/Shinichi_Kudo%27s_New_York_Case"><img src="./assets/quote-shinichi.svg" width="100%" alt="Shinichi Kudo quote (Episode 288 — New York Case): Do you need a reason to save someone's life?"/></a>
+  <br/><sub>Scene from <a href="https://www.detectiveconanworld.com/wiki/Shinichi_Kudo%27s_New_York_Case"><b>Detective Conan · Episode 288 — Shinichi Kudo's New York Case ↗</b></a></sub>
 </p>
 
 > **◈ Full Solidarity with Palestine** — Never stay silent in the face of injustice. Stand for humanity, help those in need, and **boycott products and companies that fund or support the killing and oppression of Palestinians**.
 
 <p align="center">
-  <img src="./assets/footer-wave.svg" width="100%" alt="Throughout Heaven and Earth, every system leaves a trace."/>
+  <img src="./assets/footer-wave.svg" width="100%" alt="Throughout Heaven and Earth, there is only one truth."/>
 </p>

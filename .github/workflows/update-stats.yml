@@ -1,12 +1,12 @@
 # ─────────────────────────────────────────────────────────────────────────────
-#  Daily Telemetry Sync (TryHackMe Streak +1 & Live Monkeytype Stats)
-#  Regenerates assets/tryhackme-stats.svg and assets/monkeytype-stats.svg daily.
+#  Daily Telemetry Sync — 08:00 AM Tunisia Time (07:00 UTC)
+#  Auto-updates TryHackMe streak, live Monkeytype speed, & Duolingo streak.
 # ─────────────────────────────────────────────────────────────────────────────
 name: Update Live Telemetry Cards
 
 on:
   schedule:
-    - cron: "5 0 * * *" # daily at 00:05 UTC
+    - cron: "0 7 * * *" # daily at 08:00 AM Tunis (UTC+1)
   workflow_dispatch: # manual trigger from Actions tab
 
 permissions:
@@ -29,15 +29,15 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Regenerate TryHackMe & Monkeytype SVGs
+      - name: Regenerate TryHackMe, Monkeytype & Duolingo SVGs
         run: python scripts/update_stats.py
 
       - name: Commit updated SVGs if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/tryhackme-stats.svg assets/monkeytype-stats.svg
+          git add assets/tryhackme-stats.svg assets/monkeytype-stats.svg assets/duolingo-stats.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore: daily sync TryHackMe streak & Monkeytype stats"
+            git commit -m "chore: daily 08:00 sync TryHackMe, Monkeytype & Duolingo stats"
             git push
           fi

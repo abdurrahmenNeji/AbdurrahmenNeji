@@ -1,23 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="t">
-  <title id="t">Throughout Heaven and Earth, every system leaves a trace.</title>
+  <title id="t">Throughout Heaven and Earth, there is only one truth.</title>
   <style>
     .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
     .breathe { animation: breathe 5s ease-in-out infinite; }
-    @keyframes breathe { 0%,100% { opacity: .7; } 50% { opacity: 1; } }
+    @keyframes breathe { 0%,100% { opacity: .75; } 50% { opacity: 1; } }
   </style>
   <defs>
     <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7c3aed" stop-opacity=".7"/><stop offset="1" stop-color="#05030a"/></linearGradient>
     <linearGradient id="w2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a855f7" stop-opacity=".55"/><stop offset="1" stop-color="#05030a"/></linearGradient>
     <linearGradient id="w3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3b1d6a"/><stop offset="1" stop-color="#05030a"/></linearGradient>
     <linearGradient id="w4" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#110b22"/><stop offset=".45" stop-color="#0d0818"/><stop offset="1" stop-color="#05030a"/></linearGradient>
-    <linearGradient id="edge" x1="0" x2="1">
-      <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
-      <stop offset=".25" stop-color="#a855f7"/>
-      <stop offset=".5" stop-color="#38bdf8"/>
-      <stop offset=".75" stop-color="#a855f7"/>
-      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
-    </linearGradient>
     <filter id="tg" x="-10%" y="-60%" width="120%" height="220%">
       <feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/>
       <feFlood flood-color="#a855f7" flood-opacity=".7"/>
@@ -42,7 +35,7 @@
   </path>
   </g>
   <g class="breathe">
-    <text x="600" y="129" text-anchor="middle" class="sans" font-size="16" font-style="italic" fill="#f3e8ff" letter-spacing=".6" filter="url(#tg)">“Throughout Heaven and Earth, every system leaves a trace.”</text>
+    <text x="600" y="129" text-anchor="middle" class="sans" font-size="16" font-style="italic" fill="#f3e8ff" letter-spacing=".6" filter="url(#tg)">“Throughout Heaven and Earth, there is only one truth.”</text>
   </g>
   <text x="600" y="107" text-anchor="middle" class="mono" font-size="9.5" fill="#a78bfa" letter-spacing="4" opacity=".8">◈ END OF TRANSMISSION ◈</text>
 </svg>
