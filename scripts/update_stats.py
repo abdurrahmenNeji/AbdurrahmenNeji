@@ -31,6 +31,7 @@ DUO_BASE_STREAK = 281
 
 THM_USER = "abdurrahmenneji"
 MT_USER = "Abdurrahmen"
+CHESS_USER = "kudothemaster"
 
 
 def b64_uri(path: str, mime: str) -> str:
@@ -349,17 +350,165 @@ def build_duo_svg(s: dict) -> str:
 """
 
 
+def get_chess_stats() -> dict:
+    # Verified live defaults from api.chess.com on 2026-12-16
+    stats = {
+        "rapid": 1099, "rapid_best": 1110, "rapid_wins": 410,
+        "blitz": 778, "blitz_best": 1037,
+        "bullet": 763, "bullet_best": 923,
+        "tactics": 1918, "rush": 30,
+        "league": "Champion",
+        "total_wins": 1037,
+    }
+    prof = fetch_json(f"https://api.chess.com/pub/player/{CHESS_USER}")
+    if isinstance(prof, dict) and isinstance(prof.get("league"), str):
+        stats["league"] = prof["league"]
+    live = fetch_json(f"https://api.chess.com/pub/player/{CHESS_USER}/stats")
+    if isinstance(live, dict):
+        def pull(key: str):
+            sec = live.get(key, {})
+            last = sec.get("last", {}).get("rating")
+            best = sec.get("best", {}).get("rating")
+            wins = sec.get("record", {}).get("win", 0)
+            return last, best, wins
+
+        r_l, r_b, r_w = pull("chess_rapid")
+        bz_l, bz_b, bz_w = pull("chess_blitz")
+        bu_l, bu_b, bu_w = pull("chess_bullet")
+        _, _, d_w = pull("chess_daily")
+        if isinstance(r_l, int):
+            stats["rapid"] = r_l
+        if isinstance(r_b, int):
+            stats["rapid_best"] = r_b
+        if isinstance(r_w, int):
+            stats["rapid_wins"] = r_w
+        if isinstance(bz_l, int):
+            stats["blitz"] = bz_l
+        if isinstance(bz_b, int):
+            stats["blitz_best"] = bz_b
+        if isinstance(bu_l, int):
+            stats["bullet"] = bu_l
+        if isinstance(bu_b, int):
+            stats["bullet_best"] = bu_b
+        total_w = sum(x for x in (r_w, bz_w, bu_w, d_w) if isinstance(x, int))
+        if total_w > 0:
+            stats["total_wins"] = total_w
+        tact = live.get("tactics", {}).get("highest", {}).get("rating")
+        if isinstance(tact, int):
+            stats["tactics"] = tact
+        rush = live.get("puzzle_rush", {}).get("best", {}).get("score")
+        if isinstance(rush, int):
+            stats["rush"] = rush
+    return stats
+
+
+def build_chess_svg(s: dict) -> str:
+    W, H = 840, 148
+    cols = [
+        ("RAPID", str(s["rapid"]), f"Best {s['rapid_best']}", "#38bdf8"),
+        ("PUZZLES", str(s["tactics"]), f"Rush {s['rush']}", "#c084fc"),
+        ("BLITZ", str(s["blitz"]), f"Best {s['blitz_best']}", "#a855f7"),
+        ("BULLET", str(s["bullet"]), f"Best {s['bullet_best']}", "#f43f5e"),
+    ]
+    metric_svg = []
+    for i, (label, val, sub, color) in enumerate(cols):
+        cx = 496 + i * 94
+        sep = f'<line x1="{cx-47}" y1="40" x2="{cx-47}" y2="112" stroke="#3b1d6a" stroke-opacity=".5"/>' if i else ""
+        metric_svg.append(f"""  {sep}
+  <g transform="translate({cx} 54)">
+    <text text-anchor="middle" class="mono" font-size="9.5" fill="#a78bfa" letter-spacing="1.4">{label}</text>
+    <text y="28" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="{color}">{val}</text>
+    <text y="46" text-anchor="middle" class="mono" font-size="9.5" fill="#e9d5ff" opacity=".8">{sub}</text>
+  </g>""")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
+  <title id="t">Chess.com — {CHESS_USER} — You think you can beat me at chess? Give it a try.</title>
+  <desc id="d">Chess.com Champion League player {CHESS_USER}: Rapid {s['rapid']} (best {s['rapid_best']}), Puzzles {s['tactics']}, Blitz {s['blitz']}, Bullet {s['bullet']}.</desc>
+  <style>
+    .mono {{ font-family: {MONO}; }}
+    .sans {{ font-family: {SANS}; }}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#140b29"/>
+      <stop offset=".5" stop-color="#0d0818"/>
+      <stop offset="1" stop-color="#140b29"/>
+    </linearGradient>
+    <linearGradient id="glint" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#a855f7"/>
+      <stop offset=".5" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#22c55e"/>
+    </linearGradient>
+    <radialGradient id="knGlow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#a855f7" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="2.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-20%" y="-40%" width="140%" height="180%">
+      <feGaussianBlur stdDeviation="1.4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="url(#bg)" stroke="#3b1d6a" stroke-width="1.2"/>
+  <rect x="1" y="1" width="{W-2}" height="{H-2}" rx="14" fill="none" stroke="url(#glint)" stroke-width="1.5" pathLength="1000" stroke-dasharray="140 860" stroke-linecap="round" filter="url(#glow)">
+    <animate attributeName="stroke-dashoffset" values="1000;0" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Subtle dark purple accent strip on far left -->
+  <rect x="1" y="24" width="3.5" height="100" rx="1.7" fill="#a855f7" filter="url(#glow)"/>
+
+  <!-- Animated Chess Knight Emblem -->
+  <g transform="translate(52 74)">
+    <circle r="36" fill="url(#knGlow)">
+      <animate attributeName="r" values="32;40;32" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="29" fill="#1a1033" stroke="#3b1d6a" stroke-width="1.4"/>
+    <circle r="29" fill="none" stroke="url(#glint)" stroke-width="1.6" stroke-dasharray="116 66" stroke-linecap="round">
+      <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+    </circle>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 1;0 -3;0 1" dur="2.8s" repeatCount="indefinite"/>
+      <path d="M-10 15 H11 V11 H9 L8 4 C11 -1 12 -8 7 -13 L6 -16 L2 -13 C-3 -13 -8 -9 -11 -4 L-9 -1 L-4 -2 C-6 2 -8 6 -8 11 H-10 Z" fill="#f3e8ff" stroke="#a855f7" stroke-width="1.1" stroke-linejoin="round"/>
+      <circle cx="-3" cy="-7" r="1.4" fill="#38bdf8"/>
+    </g>
+  </g>
+
+  <!-- Left Text & Challenge CTA -->
+  <text x="96" y="34" class="mono" font-size="10" font-weight="700" fill="#38bdf8" letter-spacing="1.4">CHESS.COM // @{CHESS_USER.upper()} · {s['league'].upper()}</text>
+  <text x="96" y="64" class="sans" font-size="16" font-weight="800" fill="#f3e8ff" filter="url(#soft)">“You think you can beat me at chess?”</text>
+  <text x="96" y="86" class="sans" font-size="13" font-style="italic" fill="#c084fc">Give it a try — {s['total_wins']:,}+ wins on the board.</text>
+
+  <rect x="96" y="102" width="168" height="26" rx="13" fill="#1e1138" stroke="#a855f7" stroke-width="1.2"/>
+  <text x="180" y="119" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#f3e8ff" letter-spacing="1.4">CHALLENGE ME ↗</text>
+
+  <!-- Vertical separator -->
+  <line x1="444" y1="24" x2="444" y2="124" stroke="#3b1d6a" stroke-opacity=".65"/>
+
+  <!-- Live 4-column Ratings -->
+{''.join(metric_svg)}
+
+  <text x="{W-20}" y="136" text-anchor="end" class="mono" font-size="9" fill="#a78bfa" opacity=".8">chess.com/member/{CHESS_USER} · live synced 08:00</text>
+</svg>
+"""
+
+
 def main() -> None:
     thm = get_thm_stats()
     mt = get_monkeytype_stats()
     duo = get_duo_stats()
+    chess = get_chess_stats()
     with open(os.path.join(ASSETS, "tryhackme-stats.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_thm_svg(thm))
     with open(os.path.join(ASSETS, "monkeytype-stats.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_mt_svg(mt))
     with open(os.path.join(ASSETS, "duolingo-stats.svg"), "w", encoding="utf-8", newline="\n") as f:
         f.write(build_duo_svg(duo))
-    print(f"Updated TryHackMe (streak={thm['streak']}), Monkeytype (peak={mt['w10_wpm']} WPM), Duolingo (streak={duo['streak']})")
+    with open(os.path.join(ASSETS, "chess-stats.svg"), "w", encoding="utf-8", newline="\n") as f:
+        f.write(build_chess_svg(chess))
+    print(f"Updated TryHackMe (streak={thm['streak']}), Monkeytype (peak={mt['w10_wpm']} WPM), Duolingo (streak={duo['streak']}), Chess (rapid={chess['rapid']}, puzzles={chess['tactics']})")
 
 
 if __name__ == "__main__":

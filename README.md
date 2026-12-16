@@ -42,6 +42,7 @@
   <a href="https://medium.com/@abdurrahmenneji/saving-energy-time-and-money-by-improving-citizens-lives-through-public-services-digitalization-36fba2dd005f"><img src="https://img.shields.io/badge/-Medium%20Article-0d0818?style=for-the-badge&logo=medium&logoColor=f3e8ff&labelColor=7c3aed" alt="Medium Article"/></a>
   <a href="https://tryhackme.com/p/abdurrahmenneji"><img src="https://img.shields.io/badge/-TryHackMe-0d0818?style=for-the-badge&logo=tryhackme&logoColor=f3e8ff&labelColor=7c3aed" alt="TryHackMe"/></a>
   <a href="https://monkeytype.com/profile/Abdurrahmen"><img src="https://img.shields.io/badge/-Monkeytype-0d0818?style=for-the-badge&logo=monkeytype&logoColor=f3e8ff&labelColor=7c3aed" alt="Monkeytype"/></a>
+  <a href="https://www.chess.com/member/kudothemaster"><img src="https://img.shields.io/badge/-Chess.com-0d0818?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YzZThmZiIgZD0iTTE5IDIySDV2LTJoMTR2MnpNMTcuMTYgOC4yNkE0Ljk2IDQuOTYgMCAwIDAgMTMgNlY0aDJWMkg5djJoMnYyYTQuOTcgNC45NyAwIDAgMC00LjE2IDIuMjZMNiAxMGwzIDItMiA2aDEwbC0yLTYgMy0yLS44NC0xLjc0eiIvPjwvc3ZnPg%3D%3D&logoColor=f3e8ff&labelColor=7c3aed" alt="Chess.com"/></a>
   <a href="https://github.com/abdurrahmenNeji/abdurrahmen-portfolio"><img src="https://img.shields.io/badge/-Portfolio-0d0818?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2YzZThmZiIgZD0iTTEyIDJhMTAgMTAgMCAxIDAgMCAyMCAxMCAxMCAwIDAgMCAwLTIwem02LjkzIDZoLTIuOTVhMTUuNjUgMTUuNjUgMCAwIDAtMS4zOC0zLjU2QTguMDMgOC4wMyAwIDAgMSAxOC45MyA4ek0xMiA0LjA0Yy44MyAxLjIgMS40OCAyLjUzIDEuOTEgMy45NmgtMy44MmMuNDMtMS40MyAxLjA4LTIuNzYgMS45MS0zLjk2ek00LjI2IDE0QzQuMSAxMy4zNiA0IDEyLjY5IDQgMTJzLjEtMS4zNi4yNi0yaDMuMzhjLS4wOC42Ni0uMTQgMS4zMi0uMTQgMnMuMDYgMS4zNC4xNCAySDQuMjZ6bS44MSAyaDIuOTVjLjMyIDEuMjUuNzggMi40NSAxLjM4IDMuNTZBNy45ODcgNy45ODcgMCAwIDEgNS4wNyAxNnptMi45NS04SDUuMDdhNy45ODcgNy45ODcgMCAwIDEgNC4zMy0zLjU2QTE1LjY1IDE1LjY1IDAgMCAwIDguMDIgOHpNMTIgMTkuOTZjLS44My0xLjItMS40OC0yLjUzLTEuOTEtMy45NmgzLjgyYy0uNDMgMS40My0xLjA4IDIuNzYtMS45MSAzLjk2ek0xNC4zNCAxNEg5LjY2Yy0uMDktLjY2LS4xNi0xLjMyLS4xNi0ycy4wNy0xLjM1LjE2LTJoNC42OGMuMDkuNjUuMTYgMS4zMi4xNiAycy0uMDcgMS4zNC0uMTYgMnptLjI1IDUuNTZjLjYtMS4xMSAxLjA2LTIuMzEgMS4zOC0zLjU2aDIuOTVhOC4wMyA4LjAzIDAgMCAxLTQuMzMgMy41NnpNMTYuMzYgMTRjLjA4LS42Ni4xNC0xLjMyLjE0LTJzLS4wNi0xLjM0LS4xNC0yaDMuMzhjLjE2LjY0LjI2IDEuMzEuMjYgMnMtLjEgMS4zNi0uMjYgMmgtMy4zOHoiLz48L3N2Zz4%3D&logoColor=f3e8ff&labelColor=7c3aed" alt="Portfolio"/></a>
 </p>
 
@@ -206,12 +207,17 @@
 </table>
 
 <p align="center">
+  <a href="https://www.chess.com/member/kudothemaster"><img src="./assets/chess-stats.svg" width="840" alt="You think you can beat me at chess? Give it a try — Chess.com @kudothemaster"/></a>
+  <br/><sub><i>“You think you can beat me at chess?”</i> — <a href="https://www.chess.com/member/kudothemaster"><b>Give it a try on Chess.com (@kudothemaster) ↗</b></a></sub>
+</p>
+
+<p align="center">
   <img src="https://komarev.com/ghpvc/?username=abdurrahmenNeji&color=7c3aed&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abdurrahmenNeji&show_icons=true&rank_icon=github&ring_color=a855f7&hide_border=false&bg_color=0d0818&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&border_color=3b1d6a" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=abdurrahmenNeji&background=0d0818&border=3b1d6a&stroke=3b1d6a&ring=a855f7&fire=c084fc&currStreakNum=f3e8ff&currStreakLabel=c084fc&sideNums=e9d5ff&sideLabels=c084fc&dates=a78bfa&hide_border=false" alt="GitHub streak"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=abdurrahmenNeji&show_icons=true&cache_seconds=1800&rank_icon=github&ring_color=a855f7&hide_border=false&bg_color=0d0818&title_color=c084fc&icon_color=a855f7&text_color=e9d5ff&border_color=3b1d6a" alt="GitHub stats"/>
+  <img height="165" src="https://streak-stats.demolab.com?user=abdurrahmenNeji&background=0d0818&border=3b1d6a&stroke=3b1d6a&ring=a855f7&fire=c084fc&currStreakNum=f3e8ff&currStreakLabel=c084fc&sideNums=e9d5ff&sideLabels=c084fc&dates=a78bfa&hide_border=false&mode=daily&v=3" alt="GitHub streak"/>
 </p>
 
 <p align="center">
