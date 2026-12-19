@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="108" viewBox="0 0 560 108" role="img" aria-labelledby="t d">
-  <title id="t">Duolingo Consistency — 284-Day Streak</title>
-  <desc id="d">284-day Duolingo streak showcasing daily consistency across languages: Arabic, English C2, French, German.</desc>
+  <title id="t">Duolingo Consistency — 285-Day Streak</title>
+  <desc id="d">285-day Duolingo streak showcasing daily consistency across languages: Arabic, English C2, French, German.</desc>
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
     .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
@@ -39,7 +39,7 @@
   </g>
 
   <text x="102" y="34" class="mono" font-size="10.5" font-weight="700" fill="#4ade80" letter-spacing="1.8">DUOLINGO // DAILY CONSISTENCY</text>
-  <text x="102" y="64" class="sans" font-size="25" font-weight="800" fill="#f3e8ff">284 <tspan font-size="14" fill="#c084fc" font-weight="700">DAY STREAK</tspan></text>
+  <text x="102" y="64" class="sans" font-size="25" font-weight="800" fill="#f3e8ff">285 <tspan font-size="14" fill="#c084fc" font-weight="700">DAY STREAK</tspan></text>
   <text x="102" y="88" class="mono" font-size="10" fill="#a78bfa">Languages: <tspan fill="#e9d5ff">Arabic · English (C2) · French · German</tspan></text>
 
   <rect x="444" y="20" width="96" height="20" rx="10" fill="#1e1138" stroke="#3b1d6a"/>

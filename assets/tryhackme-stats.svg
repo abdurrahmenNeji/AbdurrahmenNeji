@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="210" viewBox="0 0 560 210" role="img" aria-labelledby="t d">
   <title id="t">TryHackMe Stats — abdurrahmenneji</title>
-  <desc id="d">TryHackMe 334-day streak, Top 6%, Platinum League, Rank #1 Gold League.</desc>
+  <desc id="d">TryHackMe 335-day streak, Top 6%, Platinum League, Rank #1 Gold League.</desc>
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
     .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
@@ -53,7 +53,7 @@
     <circle r="44" fill="none" stroke="url(#glint)" stroke-width="6" stroke-dasharray="235 45" stroke-linecap="round" filter="url(#glow)">
       <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
     </circle>
-    <text y="-2" text-anchor="middle" class="sans" font-size="27" font-weight="800" fill="#f3e8ff">334</text>
+    <text y="-2" text-anchor="middle" class="sans" font-size="27" font-weight="800" fill="#f3e8ff">335</text>
     <text y="14" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#c084fc" letter-spacing="1.6">DAY STREAK</text>
     <text y="27" text-anchor="middle" class="mono" font-size="8" fill="#38bdf8">AUTO-UPDATING</text>
   </g>
