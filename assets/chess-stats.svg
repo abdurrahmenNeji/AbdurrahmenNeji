@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="148" viewBox="0 0 840 148" role="img" aria-labelledby="t d">
   <title id="t">Chess.com — kudothemaster — You think you can beat me at chess? Give it a try.</title>
-  <desc id="d">Chess.com Champion League player kudothemaster: Rapid 1145 (best 1154), Puzzles 1918, Blitz 732, Bullet 714.</desc>
+  <desc id="d">Chess.com Champion League player kudothemaster: Rapid 1153 (best 1154), Puzzles 1918, Blitz 749, Bullet 729.</desc>
   <style>
     .mono { font-family: 'JetBrains Mono', 'Fira Code', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
     .sans { font-family: 'Segoe UI', 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
@@ -57,7 +57,7 @@
   <!-- Left Text & Challenge CTA -->
   <text x="96" y="34" class="mono" font-size="10" font-weight="700" fill="#38bdf8" letter-spacing="1.4">CHESS.COM // @KUDOTHEMASTER · CHAMPION</text>
   <text x="96" y="64" class="sans" font-size="16" font-weight="800" fill="#f3e8ff" filter="url(#soft)">“You think you can beat me at chess?”</text>
-  <text x="96" y="86" class="sans" font-size="13" font-style="italic" fill="#c084fc">Give it a try — 1,068+ wins on the board.</text>
+  <text x="96" y="86" class="sans" font-size="13" font-style="italic" fill="#c084fc">Give it a try — 1,079+ wins on the board.</text>
 
   <rect x="96" y="102" width="168" height="26" rx="13" fill="#1e1138" stroke="#a855f7" stroke-width="1.2"/>
   <text x="180" y="119" text-anchor="middle" class="mono" font-size="10" font-weight="700" fill="#f3e8ff" letter-spacing="1.4">CHALLENGE ME ↗</text>
@@ -69,7 +69,7 @@
   
   <g transform="translate(496 54)">
     <text text-anchor="middle" class="mono" font-size="9.5" fill="#a78bfa" letter-spacing="1.4">RAPID</text>
-    <text y="28" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="#38bdf8">1145</text>
+    <text y="28" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="#38bdf8">1153</text>
     <text y="46" text-anchor="middle" class="mono" font-size="9.5" fill="#e9d5ff" opacity=".8">Best 1154</text>
   </g>  <line x1="543" y1="40" x2="543" y2="112" stroke="#3b1d6a" stroke-opacity=".5"/>
   <g transform="translate(590 54)">
@@ -79,12 +79,12 @@
   </g>  <line x1="637" y1="40" x2="637" y2="112" stroke="#3b1d6a" stroke-opacity=".5"/>
   <g transform="translate(684 54)">
     <text text-anchor="middle" class="mono" font-size="9.5" fill="#a78bfa" letter-spacing="1.4">BLITZ</text>
-    <text y="28" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="#a855f7">732</text>
+    <text y="28" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="#a855f7">749</text>
     <text y="46" text-anchor="middle" class="mono" font-size="9.5" fill="#e9d5ff" opacity=".8">Best 1037</text>
   </g>  <line x1="731" y1="40" x2="731" y2="112" stroke="#3b1d6a" stroke-opacity=".5"/>
   <g transform="translate(778 54)">
     <text text-anchor="middle" class="mono" font-size="9.5" fill="#a78bfa" letter-spacing="1.4">BULLET</text>
-    <text y="28" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="#f43f5e">714</text>
+    <text y="28" text-anchor="middle" class="sans" font-size="23" font-weight="800" fill="#f43f5e">729</text>
     <text y="46" text-anchor="middle" class="mono" font-size="9.5" fill="#e9d5ff" opacity=".8">Best 923</text>
   </g>
 
