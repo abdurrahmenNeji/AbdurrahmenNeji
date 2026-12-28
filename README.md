@@ -1,5 +1,5 @@
 <!-- ════════════════════════════════════════════════════════════════════════
-     ABDURRAHMEN NEJI ·
+     ABDURRAHMEN NEJI 
      if you're reading this, hi, following will make me feel happy
      "There is always only one truth." — 真実はいつもひとつ
      Self-contained animated SVGs in /assets/ + daily auto-updating stats.
